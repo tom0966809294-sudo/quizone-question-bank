@@ -1,0 +1,3606 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31",
+  "items": [
+    {
+      "id": "eng_1",
+      "subject": "ENGLISH",
+      "question": "This dress is pretty, ______ it does not look good on me.",
+      "options": [
+        "so",
+        "but",
+        "or",
+        "if"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_2",
+      "subject": "ENGLISH",
+      "question": "My cat got excited when it saw the boy ______ the birds.",
+      "options": [
+        "catches",
+        "catching",
+        "to catch",
+        "caught"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_3",
+      "subject": "ENGLISH",
+      "question": "Mr. Jackson is a very ______ writer; people of all ages enjoy his stories.",
+      "options": [
+        "polite",
+        "popular",
+        "handsome",
+        "honest"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_4",
+      "subject": "ENGLISH",
+      "question": "Playing sports at least three times a week ______ good for your health.",
+      "options": [
+        "is",
+        "are",
+        "has",
+        "have"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_5",
+      "subject": "ENGLISH",
+      "question": "Charles ______ a day in the department store looking for a hat for his wife.",
+      "options": [
+        "cost",
+        "spent",
+        "saw",
+        "made"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_6",
+      "subject": "ENGLISH",
+      "question": "______ a map with you when you go to a place for the first time.",
+      "options": [
+        "Have taken",
+        "Take",
+        "Taking",
+        "To take"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_7",
+      "subject": "ENGLISH",
+      "question": "Mark studies very hard and never ______ classes. He goes to school even when he is sick.",
+      "options": [
+        "loses",
+        "misses",
+        "changes",
+        "forgets"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_8",
+      "subject": "ENGLISH",
+      "question": "My favorite dress is ______ my mom made for me for the New Year.",
+      "options": [
+        "it",
+        "the one",
+        "this",
+        "which"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_9",
+      "subject": "ENGLISH",
+      "question": "The factory has been throwing trash into the river for years. Now ______ must be taken to stop this.",
+      "options": [
+        "action",
+        "chances",
+        "exercise",
+        "notes"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_10",
+      "subject": "ENGLISH",
+      "question": "Karen: I've never eaten in the restaurant next to the theater. Renee: Oh, one of my friends **.",
+      "options": [
+        "does",
+        "do",
+        "has",
+        "have"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_11",
+      "subject": "ENGLISH",
+      "question": "The last five years have not been ______ to Jennie. Her face is covered with lines and she looks much older than she is.",
+      "options": [
+        "kind",
+        "special",
+        "real",
+        "enough"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_12",
+      "subject": "ENGLISH",
+      "question": "The food shops in town have all experienced a big ______ in sales these days. They have been losing business since the new supermarket opened.",
+      "options": [
+        "drop",
+        "mistake",
+        "rise",
+        "start"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_13",
+      "subject": "ENGLISH",
+      "question": "** other waiters in the restaurant have worked here longer than Clark; only Lois and Lana started working here before him.",
+      "options": [
+        "All",
+        "Most",
+        "Some",
+        "Few"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_14",
+      "subject": "ENGLISH",
+      "question": "Sabine walks so ______ in the apartment that sometimes you don't even know she's just passed by.",
+      "options": [
+        "freely",
+        "lightly",
+        "shyly",
+        "slowly"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_15",
+      "subject": "ENGLISH",
+      "question": "Anyone who reads Loren's business plan will quickly see some serious problems in it, or ______ feel something is not right.",
+      "options": [
+        "at least",
+        "even",
+        "in fact",
+        "still"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_16",
+      "subject": "ENGLISH",
+      "question": "Tammy is going to Tokyo next week. She is not sure whether to bring a coat or sweater. What words should she search on the Internet?",
+      "options": [
+        "Tokyo festival",
+        "Tokyo restaurant",
+        "Tokyo train",
+        "Tokyo weather"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_17",
+      "subject": "ENGLISH",
+      "question": "In '... He just took off. He couldn't wait for the meeting to finish. He needed to pick up his daughter at the airport.', what does 'took off' mean?",
+      "options": [
+        "To start to be successful.",
+        "To leave without telling anyone.",
+        "To leave the ground and begin to fly.",
+        "To copy something somebody does and make people laugh."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_18",
+      "subject": "ENGLISH",
+      "question": "Dennis enjoys ______ in public. He is proud of his beautiful voice.",
+      "options": [
+        "dancing",
+        "drawing",
+        "shopping",
+        "singing"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_19",
+      "subject": "ENGLISH",
+      "question": "Mrs. Johnson can't hear very well. If you need to talk to her, you must ______.",
+      "options": [
+        "explain",
+        "hurry",
+        "listen",
+        "shout"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_20",
+      "subject": "ENGLISH",
+      "question": "People got very excited when they watched Ms. Smith ______ at the party.",
+      "options": [
+        "danced",
+        "dancing",
+        "has danced",
+        "to dance"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_21",
+      "subject": "ENGLISH",
+      "question": "I tried on these shoes in several different ______, and I thought the white pair looked best on me.",
+      "options": [
+        "colors",
+        "prices",
+        "shapes",
+        "sizes"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_22",
+      "subject": "ENGLISH",
+      "question": "Rex did not feel the earthquake this morning. He ______ in the park at the time.",
+      "options": [
+        "jogged",
+        "was jogging",
+        "has jogged",
+        "would jog"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_23",
+      "subject": "ENGLISH",
+      "question": "Mr. Lee has worked in the same store for ten years; he's never thought about ______ his job.",
+      "options": [
+        "changing",
+        "finding",
+        "remembering",
+        "starting"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_24",
+      "subject": "ENGLISH",
+      "question": "I didn't take the bus today because it was ______. All the seats were taken and a lot of students were standing.",
+      "options": [
+        "dirty",
+        "fast",
+        "full",
+        "wrong"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_25",
+      "subject": "ENGLISH",
+      "question": "Don't go away when you're cooking, ______ the food might burn.",
+      "options": [
+        "but",
+        "if",
+        "or",
+        "so"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_26",
+      "subject": "ENGLISH",
+      "question": "Jerry wanted to know ______ he was kicked off the soccer team, but no one gave him a good reason.",
+      "options": [
+        "where",
+        "when",
+        "whether",
+        "why"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_27",
+      "subject": "ENGLISH",
+      "question": "Jenny is already forty, doesn't have a job and often makes trouble for her parents. To them, she is really a(n) ______.",
+      "options": [
+        "daughter",
+        "example",
+        "gift",
+        "headache"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_28",
+      "subject": "ENGLISH",
+      "question": "Ed and Jill ______ camping this weekend, so they have to finish their homework by Friday.",
+      "options": [
+        "went",
+        "were going",
+        "are going",
+        "have gone"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_29",
+      "subject": "ENGLISH",
+      "question": "Doraemon, a blue Japanese robot cat, has hated mice since his ears ______ by a mouse.",
+      "options": [
+        "bit",
+        "bite",
+        "were bitten",
+        "have bitten"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_30",
+      "subject": "ENGLISH",
+      "question": "If we play some interesting games in class, there ______ more fun in learning English.",
+      "options": [
+        "are",
+        "has",
+        "will be",
+        "will have"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_31",
+      "subject": "ENGLISH",
+      "question": "The ______ of this shop was so bad; I never got any answer after I emailed them my questions.",
+      "options": [
+        "item",
+        "business",
+        "price",
+        "service"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_32",
+      "subject": "ENGLISH",
+      "question": "It's not easy to see those islands clearly from here on sunny days, and it's even less ______ to see them on cloudy days.",
+      "options": [
+        "difficult",
+        "lucky",
+        "possible",
+        "special"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_33",
+      "subject": "ENGLISH",
+      "question": "Do you remember the CD I was looking for for months? I ______ found it in a small shop. Look, here it is!",
+      "options": [
+        "almost",
+        "even",
+        "finally",
+        "still"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_34",
+      "subject": "ENGLISH",
+      "question": "Business at Jane's shop has not been good these days. And the new supermarket across the street only makes things ______.",
+      "options": [
+        "easier",
+        "worse",
+        "more boring",
+        "more convenient"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_35",
+      "subject": "ENGLISH",
+      "question": "Scott wasn't sure if the young woman before him was ______ pulled him out of a car on fire.",
+      "options": [
+        "who",
+        "the one",
+        "the one she",
+        "the one who"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_36",
+      "subject": "ENGLISH",
+      "question": "I ______ swimming for several years before I went to this high school. I gave it up because of heavy schoolwork.",
+      "options": [
+        "have practiced",
+        "am practicing",
+        "practiced",
+        "would practice"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_37",
+      "subject": "ENGLISH",
+      "question": "Frank Kane is so good in the movie that many people ______ he will win the best actor prize.",
+      "options": [
+        "expect",
+        "forget",
+        "notice",
+        "plan"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_38",
+      "subject": "ENGLISH",
+      "question": "The new medicine that just came out on the market ______ thousands of lives.",
+      "options": [
+        "and saved",
+        "has saved",
+        "saving",
+        "to save"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_39",
+      "subject": "ENGLISH",
+      "question": "Now I often think of those days with Pip, my pet dog. When I read in my room, he ______ quietly beside me.",
+      "options": [
+        "will come and sit",
+        "comes and sits",
+        "has come and sat",
+        "used to come and sit"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_40",
+      "subject": "ENGLISH",
+      "question": "My _____ hurts so much that I cannot even turn my head.",
+      "options": [
+        "arm",
+        "knee",
+        "neck",
+        "stomach"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_41",
+      "subject": "ENGLISH",
+      "question": "Our school basketball team won the national game last night. We are so _____ them.",
+      "options": [
+        "popular with",
+        "proud of",
+        "sorry for",
+        "worried about"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_42",
+      "subject": "ENGLISH",
+      "question": "Tomorrow is Sam’s last day in the office. Nobody knows why he decided to _____.",
+      "options": [
+        "hide",
+        "leave",
+        "pack",
+        "walk"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_43",
+      "subject": "ENGLISH",
+      "question": "It’s not a good idea to go mountain climbing in this bad _____. We should wait until the typhoon goes away.",
+      "options": [
+        "chance",
+        "dream",
+        "habit",
+        "weather"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_44",
+      "subject": "ENGLISH",
+      "question": "Chris loves walking with Anna on snowy days, but Anna hates _____ very much.",
+      "options": [
+        "them",
+        "so",
+        "one",
+        "it"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_45",
+      "subject": "ENGLISH",
+      "question": "Lora likes to eat bananas that are already a little brown on the outside, and so _____ I.",
+      "options": [
+        "am",
+        "do",
+        "have",
+        "will"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_46",
+      "subject": "ENGLISH",
+      "question": "Your refrigerator shouldn’t be making loud noises now, but if it _____ does, just give me a call and I’ll come check it again.",
+      "options": [
+        "already",
+        "even",
+        "finally",
+        "still"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_47",
+      "subject": "ENGLISH",
+      "question": "After winning money in the card game, Jay decided to try again. He felt that he might also be _____ a second time.",
+      "options": [
+        "famous",
+        "interested",
+        "lucky",
+        "ready"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_48",
+      "subject": "ENGLISH",
+      "question": "The knife doesn’t cut very well. It’s not as _____ as before.",
+      "options": [
+        "bright",
+        "heavy",
+        "quick",
+        "sharp"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_49",
+      "subject": "ENGLISH",
+      "question": "John will stay with his sister until he _____ an apartment.",
+      "options": [
+        "will find",
+        "would find",
+        "finds",
+        "found"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_50",
+      "subject": "ENGLISH",
+      "question": "Students _____ to go on the school trip should ask their parents first.",
+      "options": [
+        "who want",
+        "want",
+        "who they want",
+        "what they want"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_51",
+      "subject": "ENGLISH",
+      "question": "The temple sits alone in the mountains at a height of 3,000m _____ sea level.",
+      "options": [
+        "above",
+        "at",
+        "below",
+        "in"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_52",
+      "subject": "ENGLISH",
+      "question": "Patty spent several days planning to invite Charlie to dinner, _____ she couldn’t say a word when they met.",
+      "options": [
+        "but",
+        "if",
+        "or",
+        "so"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_53",
+      "subject": "ENGLISH",
+      "question": "I can’t tell you what I think of the movie because I _____ it. I’ll probably watch it this Saturday.",
+      "options": [
+        "am not seeing",
+        "don’t see",
+        "haven’t seen",
+        "won’t see"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_54",
+      "subject": "ENGLISH",
+      "question": "The new guy at the help desk answers calls like a _____. There are no ups and downs in his voice and you can’t tell if he is happy or sad.",
+      "options": [
+        "father",
+        "foreigner",
+        "radio",
+        "robot"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_55",
+      "subject": "ENGLISH",
+      "question": "Jasmine planned to spend her summer in the country, but right after she got there, she started to _____ the noise in the city.",
+      "options": [
+        "enjoy",
+        "mind",
+        "miss",
+        "notice"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_56",
+      "subject": "ENGLISH",
+      "question": "“Bad traffic” is perhaps the _____ excuse for being late when your boss knows it only takes you five minutes to walk to work.",
+      "options": [
+        "easiest",
+        "oldest",
+        "smartest",
+        "worst"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_57",
+      "subject": "ENGLISH",
+      "question": "The housework in Mr. and Mrs. Wang’s family _____ between them and their kids. Everyone’s got their own job to do.",
+      "options": [
+        "is shared",
+        "are shared",
+        "shares",
+        "share"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_58",
+      "subject": "ENGLISH",
+      "question": "I want to find another dentist because _____ pulled out a good tooth last time I went to him.",
+      "options": [
+        "I",
+        "me",
+        "mine",
+        "myself"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_59",
+      "subject": "ENGLISH",
+      "question": "Mom: Linda, you’ve been playing computer games all evening! Have you finished your report? Linda: Well, _____ most of it this afternoon, and I’ll finish it by Friday.",
+      "options": [
+        "I would do",
+        "I did",
+        "I was doing",
+        "I’ll do"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_60",
+      "subject": "ENGLISH",
+      "question": "When I was a teenager, I was very ____*. But now, it’s easier for me to talk to people.",
+      "options": [
+        "happy",
+        "lazy",
+        "popular",
+        "shy"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_61",
+      "subject": "ENGLISH",
+      "question": "Lena doesn’t want to go _____ with John because she is afraid of water.",
+      "options": [
+        "dancing",
+        "hiking",
+        "sailing",
+        "shopping"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_62",
+      "subject": "ENGLISH",
+      "question": "Cindy enjoys _____ her dad read stories to her before bed.",
+      "options": [
+        "to listen to",
+        "listening to",
+        "listen to",
+        "listens to"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_63",
+      "subject": "ENGLISH",
+      "question": "Dad is busy cooking in the kitchen. Dinner will be _____ in ten minutes.",
+      "options": [
+        "free",
+        "full",
+        "medium",
+        "ready"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_64",
+      "subject": "ENGLISH",
+      "question": "There are so many new _____ in the office. It’ll take me some time to remember who is who.",
+      "options": [
+        "faces",
+        "ideas",
+        "rules",
+        "tools"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_65",
+      "subject": "ENGLISH",
+      "question": "I feel like a ***. I was looking for my keys for hours but they have been in my pocket the whole time.",
+      "options": [
+        "fool",
+        "ghost",
+        "king",
+        "stranger"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_66",
+      "subject": "ENGLISH",
+      "question": "Mr. and Mrs. Wu have three daughters. Two are in high school, and _____ is in elementary school.",
+      "options": [
+        "each",
+        "the other",
+        "the one",
+        "the next"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_67",
+      "subject": "ENGLISH",
+      "question": "It is hard for trees to _____ along this beach because of the strong winds from the sea.",
+      "options": [
+        "blow",
+        "build",
+        "follow",
+        "grow"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_68",
+      "subject": "ENGLISH",
+      "question": "Christmas _____ and I want to visit my aunt abroad. Do you have any plans yet?",
+      "options": [
+        "came",
+        "comes",
+        "is coming",
+        "was coming"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_69",
+      "subject": "ENGLISH",
+      "question": "Jo won’t be happy if you’re late for his party tonight, so _____ sure that you arrive on time.",
+      "options": [
+        "make",
+        "makes",
+        "to make",
+        "is making"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_70",
+      "subject": "ENGLISH",
+      "question": "You may have a long drive because of the terrible ***. There are usually a lot of cars and buses during this time.",
+      "options": [
+        "experience",
+        "machine",
+        "service",
+        "traffic"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_71",
+      "subject": "ENGLISH",
+      "question": "In the future, there will _____ be greater basketball players than Stephen Curry, but now we believe he is the best!",
+      "options": [
+        "again",
+        "already",
+        "never",
+        "perhaps"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_72",
+      "subject": "ENGLISH",
+      "question": "I guess the rainwater has come in from the kitchen. See? _____ of the windows are closed except the one in the kitchen.",
+      "options": [
+        "All",
+        "Both",
+        "Most",
+        "Some"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_73",
+      "subject": "ENGLISH",
+      "question": "*** machines have been used to pick fruits for a long time, they were not used on strawberry farms until several years ago.",
+      "options": [
+        "Although",
+        "Because",
+        "Before",
+        "If"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_74",
+      "subject": "ENGLISH",
+      "question": "There are online videos that teach you exercises you can do at home. They’ll _____ you a trip to the gym, and some money too.",
+      "options": [
+        "cost",
+        "give",
+        "keep",
+        "save"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_75",
+      "subject": "ENGLISH",
+      "question": "Jane’s parents are always happy to see their grandchildren, but mine _____ less so when I visit them with my kids.",
+      "options": [
+        "is",
+        "are",
+        "do",
+        "does"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_76",
+      "subject": "ENGLISH",
+      "question": "Before she _____ about it, you should tell Daphne you broke her favorite cup.",
+      "options": [
+        "asks",
+        "asked",
+        "was asking",
+        "will ask"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_77",
+      "subject": "ENGLISH",
+      "question": "It was very windy this morning. Some of the shirts on the balcony were blown away _____ in the pond.",
+      "options": [
+        "fell",
+        "and fell",
+        "fallen",
+        "and fallen"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_78",
+      "subject": "ENGLISH",
+      "question": "Rita _____ her dogs many times a day. That’s why they’re too fat.",
+      "options": [
+        "feeds",
+        "kisses",
+        "walks",
+        "washes"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_79",
+      "subject": "ENGLISH",
+      "question": "You can ask Sophia anything about butterflies and bees. She has great _____ of insects.",
+      "options": [
+        "chances",
+        "knowledge",
+        "news",
+        "power"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_80",
+      "subject": "ENGLISH",
+      "question": "Adam slept _____ last night because he kept waking up from bad dreams.",
+      "options": [
+        "deeply",
+        "early",
+        "terribly",
+        "quickly"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_81",
+      "subject": "ENGLISH",
+      "question": "Tara enjoys being with all kinds of animals; she even _____ a snake as a pet.",
+      "options": [
+        "drops",
+        "gives",
+        "keeps",
+        "makes"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_82",
+      "subject": "ENGLISH",
+      "question": "Little Eric chose the doll _____ big brown eyes because it was the cutest in the store.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "with"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_83",
+      "subject": "ENGLISH",
+      "question": "After four hours of mountain climbing, Rosa’s legs got _____, so she took a rest on the top of the mountain.",
+      "options": [
+        "dirty",
+        "sick",
+        "sore",
+        "strong"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_84",
+      "subject": "ENGLISH",
+      "question": "Having three cups of coffee a day can’t be bad for our health, _____?",
+      "options": [
+        "can it",
+        "can they",
+        "is it",
+        "are they"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_85",
+      "subject": "ENGLISH",
+      "question": "You can’t push that door open with only one hand. It’s too heavy. You have to use _____!",
+      "options": [
+        "all",
+        "another",
+        "both",
+        "one"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_86",
+      "subject": "ENGLISH",
+      "question": "Alan works hard in his new job, and he wants to know _____ his boss feels about him.",
+      "options": [
+        "how",
+        "that",
+        "whether",
+        "why"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_87",
+      "subject": "ENGLISH",
+      "question": "I thought the girl _____ was Kate, but it was her sister, Candy. They sounded almost the same.",
+      "options": [
+        "answered the phone",
+        "she answered the phone",
+        "who answered the phone",
+        "and answered the phone"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "eng_88",
+      "subject": "ENGLISH",
+      "question": "Ken is going abroad with a woman he met online, though he doesn’t know _____ well.",
+      "options": [
+        "her",
+        "each other",
+        "any",
+        "another"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_89",
+      "subject": "ENGLISH",
+      "question": "Joe is happy he is not at the _____ of the class now. His grades are better than half of his classmates’ this school year.",
+      "options": [
+        "side",
+        "front",
+        "center",
+        "bottom"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_90",
+      "subject": "ENGLISH",
+      "question": "Look! There is not a cloud in the sky. I think the chances of getting some rain today are really _____.",
+      "options": [
+        "far",
+        "good",
+        "possible",
+        "small"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_91",
+      "subject": "ENGLISH",
+      "question": "On windy days, the flowers in my garden _____ like shy children with their heads down.",
+      "options": [
+        "bow",
+        "fall",
+        "rise",
+        "smell"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_92",
+      "subject": "ENGLISH",
+      "question": "Mr. Olson went to the doctor when he found he _____ his hair. He hoped he would be able to keep his thick hair.",
+      "options": [
+        "was losing",
+        "is losing",
+        "will lose",
+        "has lost"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "eng_93",
+      "subject": "ENGLISH",
+      "question": "Do you know what Lindsey’s first job was? Before becoming a movie star, she _____ the floors at the supermarket.",
+      "options": [
+        "mops",
+        "is mopping",
+        "has mopped",
+        "mopped"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "eng_94",
+      "subject": "ENGLISH",
+      "question": "Our dog Lassie hides under the bed every time the moon comes out. She has been _____ for years, but we don’t know why.",
+      "options": [
+        "it",
+        "like this",
+        "like us",
+        "that"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eng_95",
+      "subject": "ENGLISH",
+      "question": "Tom: Sam, could you help me in the kitchen now? Sam: No, I _____ TV. It’s the most important game of the season.",
+      "options": [
+        "watch",
+        "watched",
+        "have watched",
+        "am watching"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_1",
+      "subject": "CHINESE",
+      "question": "「荷馬史詩是永遠的傑作，但不能永遠以它為範本。」這句話的意旨與下列何者最接近？",
+      "options": [
+        "敏銳的鑑賞力是創作優良作品的前提",
+        "創作必須求新求進，不能一味地模仿",
+        "再偉大的作品，價值也會隨時間而減損",
+        "作家過度被崇拜時，往往難以自我超越"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_2",
+      "subject": "CHINESE",
+      "question": "好朋友做了對不起你的事，傳訊息向你道歉，而你打算接受。下列回應何者最適合？",
+      "options": [
+        "孤帆遠影碧山盡，惟見長江天際流",
+        "抽刀斷水水更流，舉杯銷愁愁更愁",
+        "度盡劫波兄弟在，相逢一笑泯恩仇",
+        "馬上相逢無紙筆，憑君傳語報平安"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_3",
+      "subject": "CHINESE",
+      "question": "下列詞語「」中的字，哪一組前後讀音相同？",
+      "options": [
+        "令人「咋」舌／「乍」看之下",
+        "含「氟」牙膏／春風「拂」面",
+        "「匍」伏前進／灌溉花「圃」",
+        "滿目「瘡」痍／「愴」然涕下"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_4",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的詞語，何者使用最恰當？",
+      "options": [
+        "他發揮「全盤托出」的力量，盡力完成這項創舉",
+        "今天聚會，敬呈拙作一本，請各位不吝「貽笑大方」",
+        "孟母重視教育，帶著孟子「移樽就教」，搬到學校旁邊",
+        "即使她非科班出身，但因表現優異，舞團決定「破格錄用」"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_5",
+      "subject": "CHINESE",
+      "question": "「古代文人一旦□□宦海波濤，不但在現實面上要飽受權力紛爭所帶來的煎熬，在□□層面上，也需在仕隱哲學體系中忍受種種考驗與掙扎。」依序應填入何者？",
+      "options": [
+        "沉淪／抽象",
+        "浮沉／精神",
+        "浸淫／生活",
+        "漂泊／知覺"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_6",
+      "subject": "CHINESE",
+      "question": "下列文句，何者用字完全正確？",
+      "options": [
+        "這款保養品的效果極佳，才剛上市，名聲便不逕而走",
+        "實驗已接近完成，卻因一時疏忽而功虧一簣，令人惋惜",
+        "廢寢忘食地苦練後，他的演出果然不同反響，贏得滿堂喝采",
+        "昏睡中的乘客面對電車突如奇來的警鈴聲，一時間不知所措"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_7",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的詞語，何者沒有自謙的含意？",
+      "options": [
+        "在此「拋磚」引玉，希望大家多多指教",
+        "多虧您「青眼」有加，我才能升任經理",
+        "承蒙諸位「錯愛」，讓在下得以擔此重任",
+        "千里送「鵝毛」，這份薄禮還請先生笑納"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_8",
+      "subject": "CHINESE",
+      "question": "「脫離傳統，藝術就像沒有牧羊人的羊群；缺乏創新，藝術不過是具行屍走肉。」下列何者最能體現這句話的精神？",
+      "options": [
+        "技法自出機杼的新銳畫家",
+        "模仿當紅偶像的素人團體",
+        "融古典於現代的陶藝創作",
+        "遵循古法維護的古老建築"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_9",
+      "subject": "CHINESE",
+      "question": "「藏書室是一處有著許多迷睡靈魂的神奇陳列室，當我們呼叫他們，這些靈魂就甦醒過來。」這句話的意旨與下列何者最接近？",
+      "options": [
+        "許多作家在藏書室找到心靈的歸屬",
+        "好的作品可以喚醒讀者迷睡的靈魂",
+        "讀者可透過閱讀與作者的心靈相通",
+        "迷失在書海的讀者需要適當的指引"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_10",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的字，何者意義前後相同？",
+      "options": [
+        "舜「發」於畎畝之中／徵於色，「發」於聲，而後喻",
+        "奇山異水，天下獨「絕」／明山秀水，令人讚不「絕」口",
+        "心之所「向」，則或千或百／大軍之至，所「向」披靡",
+        "爺孃聞女來，出郭相扶「將」／欲「將」此意與君論"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_11",
+      "subject": "CHINESE",
+      "question": "下列文句，何者有語病？",
+      "options": [
+        "車子駛向這塊久別之地，我不禁有近鄉情怯之感",
+        "昂首望去，眼前是一片萬丈深淵，令人心生畏懼",
+        "忙碌的現代人無暇尋幽訪勝，更不可能遁跡深山",
+        "黑暗中，漫長的靜默裡，父親長長地嘆了一口氣"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_12",
+      "subject": "CHINESE",
+      "question": "下列文句何者有語病？",
+      "options": [
+        "他不但才華出眾，而且和藹可親",
+        "幸虧你事先做好準備，否則災情慘重",
+        "原來他有難言之隱，難怪總是愁眉不展",
+        "與其讓你在事後落淚，難道讓你犯錯懊悔"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_13",
+      "subject": "CHINESE",
+      "question": "「彎曲的生命旅路，常常會被安排與許多人與事錯身而過 甲 有些注定是淡漠的 乙 並淪為遺忘 丙 有些則產生強烈衝擊 丁 終至刻骨銘心。」何者最適合使用分號？",
+      "options": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_14",
+      "subject": "CHINESE",
+      "question": "下列文句，何者語詞使用最恰當？",
+      "options": [
+        "你到底看見了什麼？豈非這樣驚訝",
+        "並非我與他相識，這件事絕不可能善罷甘休",
+        "你所說的無非是老生常談，他哪裡聽得進去",
+        "若非我故意和你唱反調，實在是你的做法不合理"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_15",
+      "subject": "CHINESE",
+      "question": "下列選項「」中的字，何組讀音相同？",
+      "options": [
+        "「迄」今未成／「屹」立不搖",
+        "金鑲玉「嵌」／命運「坎」坷",
+        "寂「寥」冷清／「謬」誤百出",
+        "千叮萬「囑」／引人「矚」目"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_16",
+      "subject": "CHINESE",
+      "question": "小平欲致贈匾額祝賀下列四個單位，匾額上所使用的題辭何者不恰當？",
+      "options": [
+        "美滿家具店：版築有功",
+        "幸福大飯店：貴客盈門",
+        "健康醫院：仁心仁術",
+        "快樂國小：桃李滿門"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "chi_17",
+      "subject": "CHINESE",
+      "question": "下列文句，何者用字完全正確？",
+      "options": [
+        "大考將近，更要懂得善用索碎的時間",
+        "來到默生的環境不免會令人感到緊張",
+        "我忘了帶錢，拜託你先幫我代墊報名費",
+        "這項工程是讓我國邁向現代化的里程盃"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_18",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的詞語，何者使用最恰當？",
+      "options": [
+        "寵物一生病就丟棄的人，真是「若即若離」",
+        "他缺乏耐性，總是「急公好義」，莽莽撞撞",
+        "經過這次教訓後，他「幡然悔悟」，痛改前非",
+        "期末將近，大家都「庸庸碌碌」，忙得不可開交"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_19",
+      "subject": "CHINESE",
+      "question": "下列文句，何者用字完全正確？",
+      "options": [
+        "那張字畫的真跡被竊後，至今不知所衷",
+        "他只知言襲前人作法，完全不懂得變通",
+        "你去失誤招領處詢問，也許能找回錢包",
+        "樹欲靜而風不止，為人子女盡孝要及時"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_20",
+      "subject": "CHINESE",
+      "question": "下列文句中的謙詞，何者使用最恰當？",
+      "options": [
+        "足球賽後，亞軍隊伍向冠軍隊伍道賀：「承讓了，恭喜！」",
+        "同樂會時，班長自告奮勇：「如果大家不嫌棄，我就獻醜了。」",
+        "主席在會議的結語：「感謝各位提供的淺見，我們會審慎評估。」",
+        "對宴會的主人說：「謝謝你準備的薄酌，讓大家吃得非常滿足。」"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_21",
+      "subject": "CHINESE",
+      "question": "下列詞語中的「落」字，何者與「月落星沉」的「落」字意義相同？",
+      "options": [
+        "下「落」不明",
+        "草木疏「落」",
+        "丟三「落」四",
+        "水「落」石出"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_22",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的字，何者讀音正確？",
+      "options": [
+        "在賣場集滿點數就可「兌」換商品：ㄩㄝˋ",
+        "一望無「垠」的海面上漂流著幾艘小船：ㄍㄣ",
+        "這場音樂會的門票開賣不久就售「罄」：ㄑㄧㄥˋ",
+        "櫃檯上的花瓶插了一束紫色的「桔」梗花：ㄓㄜˊ"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_23",
+      "subject": "CHINESE",
+      "question": "下列各項比賽優勝的獎牌題辭，何者搭配最恰當？",
+      "options": [
+        "演說：妙筆生花",
+        "作文：新鶯出谷",
+        "書法：鐵畫銀鉤",
+        "歌唱：口若懸河"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_24",
+      "subject": "CHINESE",
+      "question": "下列文句中的詞語，何者使用最恰當？",
+      "options": [
+        "飲食應注重營養均衡，五穀不分才健康",
+        "這房子經歷風災依然堅固，真是不愧屋漏",
+        "使用儀器以蠡測海後，他終於得到準確數據",
+        "對於行將就木之人，世間的一切已無須牽掛"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_25",
+      "subject": "CHINESE",
+      "question": "「我的本行是科學而非文學甲也許這正是我的缺失乙也許這反而是我的長處，無論如何我清楚明白丙科學需要人文的關懷丁而文學需要理性的自覺。」甲乙丙丁四處何者最適合填入冒號？",
+      "options": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_26",
+      "subject": "CHINESE",
+      "question": "下列文句中的語詞，何者使用最恰當？",
+      "options": [
+        "他奮力救人的義舉，淪為一段佳話",
+        "我如此盡心，既然得到這樣的待遇",
+        "此建案已延宕多時，如今終於竣工",
+        "那件事能夠完成，不愧有你的幫忙"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_27",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的字，何者讀音正確？",
+      "options": [
+        "有些玩笑話沒拿捏好分寸，就可能變成「揶」揄：ㄧㄝˊ",
+        "這家賣場備有各種「晾」晒工具，提供消費者選購：ㄐㄧㄥ",
+        "這齣音樂劇結合不同族群的元素，打破文化的「藩」籬：ㄆㄢ",
+        "原以為勝券在握，卻因一時疏忽，竟從雲端「栽」了下來：ㄘㄞˊ"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "chi_28",
+      "subject": "CHINESE",
+      "question": "下列文句，何者用字完全正確？",
+      "options": [
+        "所謂有志竟成，努力必能得到回報",
+        "得饒人處且饒人，你何必趕進殺絕",
+        "想到他的處境，我情不自盡地落淚",
+        "眼不見為靜，把雜物塞進櫃子就好"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "chi_29",
+      "subject": "CHINESE",
+      "question": "下列文句中的詞語，何者使用最恰當？",
+      "options": [
+        "這部電影的戰爭場面逼真，其慘烈不可名狀",
+        "他表面上雖然毫不在乎，但心裡卻不以為意",
+        "他的心情不言而喻，大家都不知他是喜是怒",
+        "長官對此事不置可否，讓下屬有明確的方向"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "chi_30",
+      "subject": "CHINESE",
+      "question": "下列文句中的「即」字，何者為「靠近」之意？",
+      "options": [
+        "被熱水燙傷之後，應該立「即」用大量冷水沖洗",
+        "他們兩個人的關係若「即」若離，真令人難以捉摸",
+        "本活動摸彩中獎者，憑票根「即」可至服務臺領取獎品",
+        "我不是你的傭人，別以為我可以招之「即」來，揮之即去"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "chi_31",
+      "subject": "CHINESE",
+      "question": "「散文貴在自由□體例的自由、選材的自由、篇幅的自由、表達思想的自由。寫作者可以依憑自己的認知，採用喜歡的書寫方式。」根據文意脈絡，缺空處最適合填入下列哪一個標點符號？",
+      "options": [
+        "、",
+        "？",
+        "……",
+        "——"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_32",
+      "subject": "CHINESE",
+      "question": "下列文句，何者用字完全正確？",
+      "options": [
+        "看朋友有難，他一無反顧出面幫忙",
+        "我只是區區一個無名小足，人微言輕",
+        "各種詐騙手法層出不窮，令人防不慎防",
+        "早上公車發生擦撞，幸好乘客都安然無恙"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "chi_33",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的字，何者讀音正確？",
+      "options": [
+        "海嘯過後，小鎮滿目「瘡」痍：ㄘㄤ",
+        "此事部長的心意已決，不容他人置「喙」：ㄓㄨㄛˊ",
+        "電影首映會當晚，導演「偕」同主要演員一起出席：ㄒㄧㄝˊ",
+        "這兩者「孰」輕孰重，你要考慮清楚，以免將來後悔：ㄕㄡˊ"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "chi_34",
+      "subject": "CHINESE",
+      "question": "下列友人對話中的稱謂，何者使用最恰當？",
+      "options": [
+        "「小女今天身體不適。」「請代我向令媛傳達慰問之意。」",
+        "「家兄大學畢業了嗎？」「是，家兄目前就讀研究所。」",
+        "「愚父子今天會到貴校參訪。」「歡迎賢昆仲的蒞臨。」",
+        "「請問令堂退休了嗎？」「家父還沒退休，仍在職。」"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "chi_35",
+      "subject": "CHINESE",
+      "question": "下列文句「」中的成語，何者使用最恰當？",
+      "options": [
+        "這篇作品文采出眾，「胸無點墨」的人是寫不出來的",
+        "辛勤工作之餘也要適時休息，才能達到「休戚與共」",
+        "這兩個友好的國家交流往來頻繁，關係「間不容髮」",
+        "他嚮往「瓜田李下」的鄉間生活，毫不猶豫搬離市區"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_1",
+      "subject": "MATH",
+      "question": "算式 -5/3 - (-1/6) 之值為何？",
+      "options": [
+        "-3/2",
+        "-4/3",
+        "-11/6",
+        "-4/9"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_2",
+      "subject": "MATH",
+      "question": "一元二次方程式 x² − 8x = 48 可表示成 (x − a)² = 48 + b 的形式，其中 a、b 為整數，則 a + b 之值為何？",
+      "options": [
+        "20",
+        "12",
+        "-12",
+        "-20"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_3",
+      "subject": "MATH",
+      "question": "籃球有效命中率 = (F + 0.5×P) / A，F為總進球數、P為三分球進球數、A為總出手次數。若兩人A、F皆相同，何種情形阿勝的有效命中率必高於阿維？",
+      "options": [
+        "阿勝投進的三分球比阿維多",
+        "阿勝投進的兩分球比阿維多",
+        "阿勝的三分球出手次數比阿維多",
+        "阿勝的兩分球出手次數比阿維多"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_4",
+      "subject": "MATH",
+      "question": "若 a、b 為兩質數且相差 2，則 ab + 1 之值可能為下列何者？",
+      "options": [
+        "39²",
+        "40²",
+        "41²",
+        "42²"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "math_5",
+      "subject": "MATH",
+      "question": "若正整數 a 和 420 的最大公因數為 35，則下列敘述何者正確？",
+      "options": [
+        "20 可能是 a 的因數，25 可能是 a 的因數",
+        "20 可能是 a 的因數，25 不可能是 a 的因數",
+        "20 不可能是 a 的因數，25 可能是 a 的因數",
+        "20 不可能是 a 的因數，25 不可能是 a 的因數"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "math_6",
+      "subject": "MATH",
+      "question": "(-3)³ 之值為何？",
+      "options": [
+        "-27",
+        "-9",
+        "9",
+        "27"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_7",
+      "subject": "MATH",
+      "question": "下列何者為多項式 x² − 36 的因式？",
+      "options": [
+        "x − 3",
+        "x − 4",
+        "x − 6",
+        "x − 9"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "math_8",
+      "subject": "MATH",
+      "question": "坐標平面上，一次函數 y = −2x − 6 的圖形通過下列哪一個點？",
+      "options": [
+        "(-4, 1)",
+        "(-4, 2)",
+        "(-4, -1)",
+        "(-4, -2)"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math_9",
+      "subject": "MATH",
+      "question": "已知 a = -1，b = -1又3/4，c = -1又5/8，下列大小關係何者正確？",
+      "options": [
+        "a > c > b",
+        "a > b > c",
+        "b > c > a",
+        "c > b > a"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_10",
+      "subject": "MATH",
+      "question": "有多少個正整數是 18 的倍數，同時也是 216 的因數？",
+      "options": [
+        "2",
+        "6",
+        "10",
+        "12"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math_11",
+      "subject": "MATH",
+      "question": "若想在等差數列 1, 2, 3, 4, 5 中插入一些數，使新數列仍為等差數列且首項仍為 1、末項仍為 5，則新數列的項數可能為何？",
+      "options": [
+        "11",
+        "15",
+        "30",
+        "33"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "math_12",
+      "subject": "MATH",
+      "question": "算式 3/7 − (−1/4) 之值為何？",
+      "options": [
+        "19/28",
+        "5/28",
+        "4/11",
+        "2/3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_13",
+      "subject": "MATH",
+      "question": "箱內有 50 顆白球和 10 顆紅球，每次抽一球，抽出白球放回、紅球不放回。若前 30 次共抽出紅球 4 次，則第 31 次抽出紅球的機率為何？",
+      "options": [
+        "1/5",
+        "1/6",
+        "5/12",
+        "3/28"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "math_14",
+      "subject": "MATH",
+      "question": "若 a = 3.2 × 10⁻⁵，b = 7.5 × 10⁻⁵，c = 6.3 × 10⁻⁶，則 a、b、c 三數的大小關係為何？",
+      "options": [
+        "a < b < c",
+        "a < c < b",
+        "c < a < b",
+        "c < b < a"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "math_15",
+      "subject": "MATH",
+      "question": "下列何者為多項式 5x(5x − 2) − 4(5x − 2)² 的因式分解？",
+      "options": [
+        "(5x − 2)(25x − 8)",
+        "(5x − 2)(5x − 4)",
+        "(5x − 2)(−15x + 8)",
+        "(5x − 2)(−20x + 4)"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "math_16",
+      "subject": "MATH",
+      "question": "甲、乙兩個二次函數分別為 y = (x + 20)² + 60 與 y = −(x − 30)² + 60，下列敘述何者正確？",
+      "options": [
+        "甲有最大值，且其值為 x = 20 時的 y 值",
+        "甲有最小值，且其值為 x = 20 時的 y 值",
+        "乙有最大值，且其值為 x = 30 時的 y 值",
+        "乙有最小值，且其值為 x = 30 時的 y 值"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "math_17",
+      "subject": "MATH",
+      "question": "1880～2020 年全球平均氣溫每十年上升 0.08 ℃。已知 2020 年均溫為 14.88 ℃，假設趨勢相同且每年上升度數相同，則 2020 年之後第 x 年的全球均溫為多少 ℃？",
+      "options": [
+        "14.88 + 0.08x",
+        "14.88 + 0.008x",
+        "14.88 + 0.08[x + (2020 − 1880)]",
+        "14.88 + 0.008[x + (2020 − 1880)]"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math_18",
+      "subject": "MATH",
+      "question": "ΔABC 中，∠B = 55°，∠C = 65°。分別以 B、C 為圓心，BC 長為半徑畫圓 B、圓 C，關於 A 點的位置何者正確？",
+      "options": [
+        "在圓 B 外部，在圓 C 內部",
+        "在圓 B 外部，在圓 C 外部",
+        "在圓 B 內部，在圓 C 內部",
+        "在圓 B 內部，在圓 C 外部"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_19",
+      "subject": "MATH",
+      "question": "算式 7¹⁰ × 7² ÷ 7⁴ 之值可用下列何者表示？",
+      "options": [
+        "7³",
+        "7⁵",
+        "7⁸",
+        "7¹⁶"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "math_20",
+      "subject": "MATH",
+      "question": "計算 (5x² − 2x) − (4 − 3x) 的結果，與下列何者相同？",
+      "options": [
+        "5x² − 3x",
+        "5x² + x − 4",
+        "5x² − 5x + 4",
+        "5x² − 5x − 4"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math_21",
+      "subject": "MATH",
+      "question": "已知甲方程式為 (x − 4)² = 9，乙方程式為 (x + 9)² = −4。關於甲、乙兩方程式的解的情形，下列敘述何者正確？",
+      "options": [
+        "甲有兩個相異的解，乙無解",
+        "甲有兩個相異的解，乙有兩個相異的解",
+        "甲有兩個相同的解，乙無解",
+        "甲有兩個相同的解，乙有兩個相異的解"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "math_22",
+      "subject": "MATH",
+      "question": "已知 a、b、c 皆為正整數，且 a、b 兩數的最大公因數與最小公倍數分別為 11 與 88。甲說：「a、b、c 三數的最大公因數可能比 11 大」；乙說：「a、b、c 三數的最小公倍數可能比 88 小」。何者正確？",
+      "options": [
+        "甲、乙皆正確",
+        "甲、乙皆錯誤",
+        "甲正確，乙錯誤",
+        "甲錯誤，乙正確"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math_23",
+      "subject": "MATH",
+      "question": "坐標平面上有二次函數 y = −(x + 7)² + 12 的圖形，今將此圖形向右平移 10 單位。平移過程中，此圖形與 y 軸的交點 P 位置的變化情形為何？",
+      "options": [
+        "持續向下",
+        "持續向上",
+        "先向下再向上",
+        "先向上再向下"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "math_24",
+      "subject": "MATH",
+      "question": "已知甲袋中有三顆球，分別標記 2、3、4；乙袋中有三顆球，分別標記 3、4、5。從甲、乙兩袋中各隨機抽出一球，兩球數字總和為多少的機率最大？",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math_25",
+      "subject": "MATH",
+      "question": "算式 2.45 × 98.7 − (−0.55) × 98.7 之值介於下列哪兩個數之間？",
+      "options": [
+        "150，200",
+        "200，250",
+        "250，300",
+        "300，350"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "math_26",
+      "subject": "MATH",
+      "question": "若坐標平面上有一直線 L 與 x 軸平行，且 L 通過點 (−3, −1)，則 L 的方程式為何？",
+      "options": [
+        "x = −3",
+        "y = −3",
+        "x = −1",
+        "y = −1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "math_27",
+      "subject": "MATH",
+      "question": "已知坐標平面上有二次函數 y = −(x + 5)² − 20 的圖形。甲說：「某個點的 y 坐標為 −15」；乙說：「某個點的 y 坐標為 25」。關於甲、乙的看法，何者正確？",
+      "options": [
+        "甲、乙皆正確",
+        "甲、乙皆錯誤",
+        "甲正確，乙錯誤",
+        "甲錯誤，乙正確"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "math_28",
+      "subject": "MATH",
+      "question": "某國 2023 年全國用電量為 2700 億度，預估 2024～2030 年每年增加的用電量為前一年的 2.5%。根據預估，該國 2030 年的全國用電量為多少億度？",
+      "options": [
+        "2700 × (1.025)⁷",
+        "2700 × (1.025)⁸",
+        "2700 + 7 × 2700 × 0.025",
+        "2700 + 8 × 2700 × 0.025"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_1",
+      "subject": "PHYSICS_CHEM",
+      "question": "瑋婷假設「茶壺內水量越多，將水煮沸所需的時間也越多」。下列哪一種實驗設計可直接用來驗證她的假設？",
+      "options": [
+        "完全相同茶壺裝不同水量，同爐同火力測沸騰時間",
+        "不同大小茶壺裝等量的水，同爐同火力測沸騰時間",
+        "完全相同茶壺裝不同水量，同爐同火力測瓦斯減重",
+        "完全相同茶壺裝等量的水，以不同火力測沸騰時間"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_2",
+      "subject": "PHYSICS_CHEM",
+      "question": "某化學倉庫發生爆炸，目擊者在距離約 1.5 km 處拍攝影片。關於影片中的現象，下列描述何者最合理？",
+      "options": [
+        "聽到爆炸聲後約 4～5 秒才看到爆炸火光",
+        "看到爆炸火光後約 4～5 秒才聽到爆炸聲",
+        "聽到爆炸聲後約 0.04～0.05 秒才看到火光",
+        "看到爆炸火光後約 0.04～0.05 秒才聽到聲音"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "phy_3",
+      "subject": "PHYSICS_CHEM",
+      "question": "防蚊成分「敵避」分子式為 C₁₂H₁₇NO，熔點為 −45℃，沸點為 290℃。在常溫常壓下，「敵避」應屬於下列何種物質？",
+      "options": [
+        "液體聚合物",
+        "液體化合物",
+        "固體聚合物",
+        "固體化合物"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "phy_4",
+      "subject": "PHYSICS_CHEM",
+      "question": "寒流來襲時，室內溫度為 10℃，赤腳分別踩在瓷磚與木板上，剛接觸時感覺瓷磚比木板冷很多，主要原因為何？",
+      "options": [
+        "瓷磚的比熱較木板大",
+        "瓷磚的比熱較木板小",
+        "瓷磚熱傳導的效果較木板好",
+        "瓷磚熱傳導的效果較木板差"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_5",
+      "subject": "PHYSICS_CHEM",
+      "question": "「藍月」是指一個國曆月中出現的第二次滿月。若某月出現藍月，兩次滿月的國曆日期組合最可能為何？",
+      "options": [
+        "1 號與 15 號",
+        "1 號與 31 號",
+        "7 號與 30 號",
+        "15 號與 31 號"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "phy_6",
+      "subject": "PHYSICS_CHEM",
+      "question": "舞臺劇演出時，用聚光燈照射演員讓觀眾看見表演。有關觀眾能看見演員的敘述，何者最合理？",
+      "options": [
+        "聚光燈的光線照在演員上，演員吸收這些光線",
+        "聚光燈的光線照在演員上，演員折射這些光線",
+        "聚光燈的光線照在演員上，演員反射這些光線",
+        "眼睛發出的光線照在演員上，演員折射這些光線"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_7",
+      "subject": "PHYSICS_CHEM",
+      "question": "道耳頓提出原子說後，下列哪一項最可能是因為「電子的發現」而需要修正的內容？",
+      "options": [
+        "物質均由原子組成，原子不可再分割",
+        "相同元素的原子，有相同的質量和性質",
+        "不同元素的原子，有不同的質量和性質",
+        "化學反應是原子的重新排列組合，形成新物質"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_8",
+      "subject": "PHYSICS_CHEM",
+      "question": "砒霜(As₂O₃)因含不純的硫或硫化物，接觸銀會使銀氧化產生黑色硫化銀(Ag₂S)，此即古代銀針試毒。據此推論何者最合理？",
+      "options": [
+        "硫化物發生還原反應而使銀針變黑",
+        "銀針變黑是因為三氧化二砷被還原的結果",
+        "砒霜的純度越高，與銀針反應變黑越明顯",
+        "改用活性較小的黃金，也會反應產生硫化物"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_9",
+      "subject": "PHYSICS_CHEM",
+      "question": "甲、乙在足量氧氣中燃燒：甲+3O₂→2CO₂+3H₂O，乙+3O₂→2CO₂+2H₂O。下列比較何者正確？",
+      "options": [
+        "甲的分子量大於乙，且甲可能為醇類",
+        "甲的分子量大於乙，且甲可能為烴類",
+        "乙的分子量大於甲，且乙可能為醇類",
+        "乙的分子量大於甲，且乙可能為烴類"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_10",
+      "subject": "PHYSICS_CHEM",
+      "question": "木糖醇是一種可代替蔗糖的食品添加物。若要知道木糖醇是否和乙醇一樣都是醇類，應查詢木糖醇的何項資訊？",
+      "options": [
+        "分子量",
+        "組成的原子種類與排列方式",
+        "組成的原子總數是否超過 1000 個",
+        "氫和氧的原子數目比是否為 1：1"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "phy_11",
+      "subject": "PHYSICS_CHEM",
+      "question": "虎門銷煙時把海水引入池中浸泡鴉片，再加入石灰等物質，石灰遇水會改變水溫，此改變也利於鴉片溶於水中。下列說明何者最合理？",
+      "options": [
+        "石灰溶於水為放熱反應，而高溫使鴉片更易溶於水中",
+        "石灰溶於水為吸熱反應，而高溫使鴉片更易溶於水中",
+        "鴉片浸泡海水後會使水溫上升，使其與石灰反應速率加快",
+        "鴉片浸泡海水後會使水溫下降，使其與石灰反應速率加快"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_12",
+      "subject": "PHYSICS_CHEM",
+      "question": "將裝有紅棕色二氧化氮(NO₂)的密閉玻璃瓶放入冰水中，產生無色的四氧化二氮(N₂O₄)：2 NO₂ ⇌ N₂O₄。當顏色不再改變時，反應速率的說明何者正確？",
+      "options": [
+        "正反應速率等於逆反應速率，且速率為 0",
+        "正反應速率等於逆反應速率，且速率不為 0",
+        "正反應速率不等於逆反應速率，且兩速率均不為 0",
+        "正反應速率不等於逆反應速率，且其中一速率為 0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "phy_13",
+      "subject": "PHYSICS_CHEM",
+      "question": "汽車上某測量輪胎的裝置顯示單位為 psi，可表示為 1 psi = 1 磅力／平方英寸（磅力為力的單位，英寸為長度單位）。此裝置最可能用來量測哪一項物理量？",
+      "options": [
+        "每秒轉動次數",
+        "胎內的氣體壓力",
+        "施於地面的推力",
+        "與地面間的摩擦力"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "phy_14",
+      "subject": "PHYSICS_CHEM",
+      "question": "「重力波」是帶有質量的物體進行加速度運動時在時空中產生的波動，傳播不需要介質，速率與電磁波相同（光速）。下列有關重力波的敘述何者最合理？",
+      "options": [
+        "與水波一樣都屬於力學波",
+        "與電磁波一樣都屬於力學波",
+        "與光波一樣都不屬於力學波",
+        "與超聲波一樣都不屬於力學波"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_15",
+      "subject": "PHYSICS_CHEM",
+      "question": "「金屬多以氧化物形式存在於礦物中，可利用氫和氧易起反應的特性，將氧從礦物中移除，留下純金屬和水。」關於此反應的說明何者最合理？",
+      "options": [
+        "因為氫被氧化，所以是氧化還原反應",
+        "因為礦物被氧化，所以是氧化還原反應",
+        "因為金屬氧化物溶於水呈酸性，所以是酸鹼中和反應",
+        "因為金屬氧化物溶於水呈鹼性，所以是酸鹼中和反應"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_16",
+      "subject": "PHYSICS_CHEM",
+      "question": "研究團隊測得某 84 萬公升游泳池中甜味劑安賽蜜的濃度為 2.1 × 10⁻⁷ g/L，再參考「……」後，換算得知該泳池約含有 75 公升尿液。上述「……」最可能為何？",
+      "options": [
+        "該游泳池池水的密度",
+        "加拿大人尿液的平均密度",
+        "該游泳池含有安賽蜜的總質量",
+        "加拿大人尿液中安賽蜜的平均濃度"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "phy_17",
+      "subject": "PHYSICS_CHEM",
+      "question": "孕婦產檢時常使用超聲波（超音波）檢查胎兒生長情形。當醫生使用超聲波進行檢查時，孕婦對超聲波的聽覺感受，下列說明何者最合理？",
+      "options": [
+        "孕婦會聽見低沉的轟隆聲",
+        "孕婦會聽見尖銳刺耳的聲音",
+        "因頻率過高，故孕婦聽不見超聲波",
+        "因波速過快，故孕婦聽不見超聲波"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_18",
+      "subject": "PHYSICS_CHEM",
+      "question": "某電玩公司在遊戲卡塗上苯甲地那銨，其濃度只要達到****，也就是每 1000 g 的溶液中含有 30 mg 的苯甲地那銨，便會苦到讓人難以忍受。空格最適合填入下列何者？",
+      "options": [
+        "30%",
+        "30 mg",
+        "30 ppm",
+        "30 g/cm³"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_19",
+      "subject": "PHYSICS_CHEM",
+      "question": "有三顆小球，在紅光照射下分別呈現紅色、紅色、黑色。關於這三顆小球在白光照射下所呈現顏色的推論，下列何者最合理？",
+      "options": [
+        "至少有一顆紅球",
+        "至少有一顆黑球",
+        "最多有兩顆白球",
+        "最多有兩顆綠球"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_20",
+      "subject": "PHYSICS_CHEM",
+      "question": "地質學家將二氧化碳灌入水中並注入地下岩層，這些氣泡水會和鈣、鎂等離子反應而「固化」，填充岩層空隙。此過程利用二氧化碳（水溶液）的何種性質？",
+      "options": [
+        "密度大於空氣",
+        "溶於水呈酸性",
+        "可與鈣離子反應產生難溶於水的碳酸鹽",
+        "可與鈉離子反應產生易溶於水的碳酸鹽"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_21",
+      "subject": "PHYSICS_CHEM",
+      "question": "阿偉想藉由實驗比較鋁和銅的比熱大小關係，若加熱條件相同且忽略熱量散失，下列哪一種方式最合理？",
+      "options": [
+        "分別加熱相同體積的鋁和銅，先開始熔化者比熱較小",
+        "分別加熱相同體積的鋁和銅，溫度上升較快者比熱較小",
+        "分別加熱相同質量的鋁和銅，先開始熔化者比熱較小",
+        "分別加熱相同質量的鋁和銅，溫度上升較快者比熱較小"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "phy_22",
+      "subject": "PHYSICS_CHEM",
+      "question": "小翔將上皿天平靜置於水平桌面上，發現指針靜止時偏向左邊，便進行歸零。已知歸零後指針靜止時指在中央刻度，則他的歸零動作最可能為何？",
+      "options": [
+        "將左邊的校準螺絲向內旋入",
+        "將兩端的校準螺絲均向內旋緊",
+        "在左邊的秤盤上放上一張秤量紙",
+        "使用砝碼夾將指針撥往中央的刻度"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "phy_23",
+      "subject": "PHYSICS_CHEM",
+      "question": "某種物質在自然界多數以化合物形式存在，具有良好導電性、導熱性和延展性，可拉成細絲或製成薄箔，常用於電線與通訊電纜。它屬於下列何種物質？",
+      "options": [
+        "化合物",
+        "聚合物",
+        "金屬元素",
+        "非金屬元素"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_24",
+      "subject": "PHYSICS_CHEM",
+      "question": "鈍氣又稱惰性氣體，是指氦(He)、氖(Ne)、氬(Ar)等位於週期表第 18 族的元素，這些元素具有下列何種性質？",
+      "options": [
+        "熔點均高於室溫",
+        "有相似的化學性質",
+        "有相似的物理性質",
+        "均由雙原子所組成"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "phy_25",
+      "subject": "PHYSICS_CHEM",
+      "question": "冬轉春且濕度大時，若室內溫度比室外低，空氣吹入室內容易在磁磚牆面形成水珠（返潮）。關於此現象的說明，下列何者最合理？",
+      "options": [
+        "空氣內的水分遇到較高溫的牆面凝結而形成",
+        "空氣內的水分遇到較高溫的牆面汽化而形成",
+        "空氣內的水分遇到較低溫的牆面凝結而形成",
+        "空氣內的水分遇到較低溫的牆面汽化而形成"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "phy_26",
+      "subject": "PHYSICS_CHEM",
+      "question": "天然氣主成分為甲烷(CH₄)，燃燒 1 公噸的甲烷仍會產生數公噸的二氧化碳(CO₂)。若要計算此二氧化碳排放量的實際值，需要甲烷與二氧化碳的哪一項資訊？",
+      "options": [
+        "沸點",
+        "密度",
+        "比熱",
+        "分子量"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "phy_27",
+      "subject": "PHYSICS_CHEM",
+      "question": "取 20 g 蔗糖置入 20 g 水中完全溶解得甲杯；另取 30 g 蔗糖置入 20 g 水中完全溶解得乙杯。甲和乙兩杯蔗糖水溶液的重量百分率濃度比是多少？",
+      "options": [
+        "1：1",
+        "2：3",
+        "4：5",
+        "5：6"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "phy_28",
+      "subject": "PHYSICS_CHEM",
+      "question": "在一杯 1.0 M 氫氧化鈉水溶液中持續滴入 1.0 M 的鹽酸，直到呈中性即停止。比較滴入前與停止滴入時燒杯中的鈉離子濃度變化，下列說明何者最合理？",
+      "options": [
+        "因為溶液體積增加，所以鈉離子濃度減少",
+        "因為鈉離子數目沒有改變，所以鈉離子濃度不變",
+        "因為鈉離子質量沒有改變，所以鈉離子濃度不變",
+        "因為中和反應形成鹽類析出，所以鈉離子濃度減少"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bio_1",
+      "subject": "BIOLOGY",
+      "question": "小湘在街上看到久違的好朋友，興奮地立即揮手打招呼。下列與此過程相關的神經系統運作敘述，何者正確？",
+      "options": [
+        "立即揮手是屬於反射作用",
+        "此過程的感測器是在手部肌肉",
+        "興奮的感覺是由感覺神經元產生",
+        "揮手的命令是由運動神經元傳遞"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "bio_2",
+      "subject": "BIOLOGY",
+      "question": "若將某區域的原始森林育林成種植單一物種的樹林時，此區域最可能出現下列何種變化？",
+      "options": [
+        "生產者的物種數增加",
+        "消費者的物種數增加",
+        "食物網變得比較複雜",
+        "生態系變得比較不穩定"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "bio_3",
+      "subject": "BIOLOGY",
+      "question": "豆腐乳是將豆腐接種毛黴菌進行發酵而製成。下列有關毛黴菌構造的敘述，何者最合理？",
+      "options": [
+        "不具孢子",
+        "不具粒線體",
+        "不具葉綠體",
+        "不具細胞壁"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bio_4",
+      "subject": "BIOLOGY",
+      "question": "食物中的糖分快速吸收使血糖急遽上升，會引起某激素分泌增加，使血糖快速下降。此激素為下列何者？",
+      "options": [
+        "是由肝臟分泌的胰島素",
+        "是由肝臟分泌的升糖素",
+        "是由胰島分泌的胰島素",
+        "是由胰島分泌的升糖素"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bio_5",
+      "subject": "BIOLOGY",
+      "question": "維管束植物進行某代謝作用的反應式為：「甲＋二氧化碳→氧氣＋乙＋水」。甲的名稱及其主要運送構造為何？",
+      "options": [
+        "水，由木質部運送",
+        "水，由韌皮部運送",
+        "葡萄糖，由木質部運送",
+        "葡萄糖，由韌皮部運送"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bio_6",
+      "subject": "BIOLOGY",
+      "question": "軟骨發育不全症為體染色體基因突變(顯性遺傳因子F)造成，若阿佑患病但父母皆未患病(f為正常)，則阿佑父母的基因型最可能為何？",
+      "options": [
+        "父：Ff、母：Ff",
+        "父：Ff、母：ff",
+        "父：FF、母：FF",
+        "父：ff、母：ff"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "bio_7",
+      "subject": "BIOLOGY",
+      "question": "人體副甲狀腺分泌的激素經由 X 運送，若分泌過多會影響骨骼中的 Y 含量，可能造成骨質疏鬆。推論 X 和 Y 最可能為何？",
+      "options": [
+        "X 為血液，Y 為鈣",
+        "X 為血液，Y 為鉀",
+        "X 為消化液，Y 為鈣",
+        "X 為消化液，Y 為鉀"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bio_8",
+      "subject": "BIOLOGY",
+      "question": "老師選用基因型皆為 Aa 的雄、雌長翅果蠅進行交配，觀察 1000 隻第一子代果蠅。理論上第一子代長翅與短翅的預測比例較可能為何？",
+      "options": [
+        "應全為長翅",
+        "應全為短翅",
+        "長翅與短翅比例應約為 1：3",
+        "長翅與短翅比例應約為 3：1"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "bio_9",
+      "subject": "BIOLOGY",
+      "question": "已知刺絲胞動物皆生活在水中。若想驗證網友說的「所有刺絲胞動物都生活在海洋中」是否成立，下列何種方法最能達到目的？",
+      "options": [
+        "從海洋中找到海月水母",
+        "從海月水母身上找到刺絲胞",
+        "從淡水中找到一種刺絲胞動物",
+        "從海洋中找到很多種刺絲胞動物"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bio_10",
+      "subject": "BIOLOGY",
+      "question": "將某株被子植物莖部的形成層外圍構造剔除後，此株植物逐漸因根部無法獲得養分而死亡。小書說：「較可能為雙子葉植物」；小花說：「較可能為單子葉植物」。何者合理？",
+      "options": [
+        "兩人均合理",
+        "兩人均不合理",
+        "只有小書合理",
+        "只有小花合理"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bio_11",
+      "subject": "BIOLOGY",
+      "question": "青蛙的染色體有 13 對，其中 1 對為性染色體。在不考慮突變的情況下，雌蛙卵巢內經減數分裂後的卵子，應有幾條性染色體？",
+      "options": [
+        "1 條",
+        "2 條",
+        "13 條",
+        "26 條"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bio_12",
+      "subject": "BIOLOGY",
+      "question": "在圖鑑中看到杜鵑花科(Ericaceae)中的金毛杜鵑(Rhododendron oldhamii)。若想依學名搜尋與它「同屬但不同物種」的植物，下列何種查詢方式最合適？",
+      "options": [
+        "學名第一個字為 Ericaceae 的植物",
+        "學名第二個字為 oldhamii 的植物",
+        "學名第一個字為 Rhododendron 的植物",
+        "學名為 Rhododendron oldhamii 的植物"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bio_13",
+      "subject": "BIOLOGY",
+      "question": "白尾八哥築巢偏好的位置與麻雀相近，食物種類也相似，甚至被觀察到會以麻雀幼鳥為食。白尾八哥與麻雀之間最符合下列哪兩種交互作用？",
+      "options": [
+        "競爭、掠食",
+        "競爭、共生",
+        "共生、掠食",
+        "寄生、掠食"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bio_14",
+      "subject": "BIOLOGY",
+      "question": "人類長時間利用具有某些特徵的玉米植株進行雜交育種，使玉米粒逐漸變成現代玉米的樣貌。關於此育種過程的敘述，下列何者最合理？",
+      "options": [
+        "經由營養器官進行無性生殖",
+        "經由生殖器官進行有性生殖",
+        "親代與子代的表現型都相同",
+        "親代與子代的基因型都相同"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bio_15",
+      "subject": "BIOLOGY",
+      "question": "蝦子頭部的「觸角腺」可以過濾體內液體，再吸收有用物質並排出多餘的含氮廢物。依此推測，觸角腺的功能最類似人體哪一個器官？",
+      "options": [
+        "肝臟",
+        "大腸",
+        "腎臟",
+        "尿道"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bio_16",
+      "subject": "BIOLOGY",
+      "question": "魚池中原僅有黑色鯉魚，放入 50 隻紅色鯉魚一段時間後，隨機捕捉 50 隻發現其中 5 隻為紅色。若無遷入、遷出、出生或死亡，依捉放法推算黑色鯉魚數量 X 的敘述何者正確？",
+      "options": [
+        "X 為 500 隻，為黑色鯉魚的實際數量",
+        "X 為 500 隻，為黑色鯉魚的可能數量",
+        "X 為 450 隻，為黑色鯉魚的實際數量",
+        "X 為 450 隻，為黑色鯉魚的可能數量"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "bio_17",
+      "subject": "BIOLOGY",
+      "question": "已知光合作用的過程為：「水 + 甲 —(光／葉綠體)→ 乙 + 丙 + 水」。關於甲、乙、丙三種物質的敘述，下列何者最合理？",
+      "options": [
+        "甲主要由植物從土壤中吸收",
+        "乙主要由植物根部排出至土壤",
+        "乙與呼吸作用的產物相同",
+        "丙可作為呼吸作用的反應物"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "bio_18",
+      "subject": "BIOLOGY",
+      "question": "某動物毛色黑色為顯性、白色為隱性。在甲、乙兩袋皆放入 50 顆黑棋與 50 顆白棋，各隨機抽一顆配對記錄後放回，反覆 100 次。結果中毛色為黑、為白的子代數量最可能依序為何？",
+      "options": [
+        "49、51",
+        "78、22",
+        "26、74",
+        "100、0"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bio_19",
+      "subject": "BIOLOGY",
+      "question": "穿山龍為一種藥用植物，又俗稱棒槌瓜，葉呈掌狀，花朵為白色，種子構造具有翅。根據上述資訊，下列推論何者最合理？",
+      "options": [
+        "棒槌瓜的學名為穿山龍",
+        "成熟葉背可見孢子囊堆",
+        "其植株具有果實的構造",
+        "其植株具有毬果的構造"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bio_20",
+      "subject": "BIOLOGY",
+      "question": "甲說：「肺臟流出的血液會由血管最先進入右心房。」乙說：「肝臟流出的血液會由血管最先進入右心室。」甲、乙兩人的看法是否正確？",
+      "options": [
+        "僅甲正確",
+        "僅乙正確",
+        "兩人皆正確",
+        "兩人皆錯誤"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_1",
+      "subject": "HISTORY",
+      "question": "十九世紀馬克思共產主義學說與小說家狄更斯寫實主義作品，二者在思想上的主要共同點最可能為何？",
+      "options": [
+        "支持歐洲帝國主義在各地殖民擴張",
+        "強調個人情感抒發與崇拜英雄事蹟",
+        "對法西斯政權的專制作為表示質疑",
+        "對工業革命下的歐洲社會提出反省"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_2",
+      "subject": "HISTORY",
+      "question": "2017年臺北市工地挖到日治初期的排水溝，專家判斷其建材取自附近年代更久遠的建築。此建材來源最可能是下列何者？",
+      "options": [
+        "荷蘭聯合東印度公司修築的熱蘭遮城",
+        "1930年代嘉南大圳完工後的剩餘材料",
+        "清法戰爭期間施工完成的臺北府城牆",
+        "第二次世界大戰時受損的臺灣總督府"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "his_3",
+      "subject": "HISTORY",
+      "question": "清末知識分子批評：「因為現在還有毀壞人體的風俗，這樣的風俗沒有廢除，新式的女子學校就無法設立，是外國人眼中的笑柄。」此風俗最可能為何？",
+      "options": [
+        "自幼纏足",
+        "吸食鴉片",
+        "剃度出家",
+        "薙髮留辮"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_4",
+      "subject": "HISTORY",
+      "question": "傳教士李科羅在廈門受「國姓爺」關照，但1663年返回廈門時遭新統治者逮捕，擔心被送往北京而逃到臺灣。此逃亡原因最可能與下列何者有關？",
+      "options": [
+        "日本與荷蘭互相合作",
+        "荷蘭與西班牙互相敵對",
+        "鄭氏政權與英國互相合作",
+        "清帝國與鄭氏政權互相敵對"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_5",
+      "subject": "HISTORY",
+      "question": "《周成過臺灣》描述主角適逢淡水、雞籠開港通商，在大稻埕從事新興商品出口而致富。他最有可能從事下列何種商品的貿易？",
+      "options": [
+        "茶葉",
+        "鹿皮",
+        "蔗糖",
+        "鴉片"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_6",
+      "subject": "HISTORY",
+      "question": "「透過公眾協商形成公意，將全部權力託付由公意組成的政府……人們只要服從公意，就能得到真正的自由。」此論述最可能與下列何者有關？",
+      "options": [
+        "盧梭關於主權在民的主張",
+        "希特勒針對種族主義的論述",
+        "馬克思對於工廠制度的批評",
+        "孟德斯鳩闡明三權分立的觀點"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_7",
+      "subject": "HISTORY",
+      "question": "張學良表示：「因為我與蔣委員長在意見上的衝突已無和解跡象……因國難家仇和東北軍反對辭職，決定採取兵諫拘禁蔣委員長。」此「政治主張」最可能為何？",
+      "options": [
+        "立即停止內戰，聯合各黨派抗日",
+        "反對洪憲帝制，起兵討伐袁世凱",
+        "終結軍閥混戰，完成中國的統一",
+        "攘外必先安內，全力剿滅共產黨"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_8",
+      "subject": "HISTORY",
+      "question": "距今六千多年前，某地區觀察天狼星與太陽同時升起，定365天為一年、分為三個季節，有別於兩河流域的月亮週期曆法。此發明最可能與下列何者有關？",
+      "options": [
+        "推算河川氾濫情形，掌握農業生產",
+        "公民參與城邦事務，展現民主精神",
+        "基於因果輪迴觀念，建立階級制度",
+        "追尋宇宙創世真理，崇奉一神信仰"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_9",
+      "subject": "HISTORY",
+      "question": "某中共領導人提到：「我們不但要引進發達國家的資金和技術，充分利用各國的好經驗，並且要把這種經驗與中國的實際情況結合起來。」此談話最可能與何者有關？",
+      "options": [
+        "發起文化大革命，破除四舊",
+        "推動農工大躍進，超英趕美",
+        "沒收地主土地，分配給貧農",
+        "實施改革開放，設經濟特區"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_10",
+      "subject": "HISTORY",
+      "question": "西元前十一世紀周人滅商後，因管轄土地與人口急速增加，為了長治久安設計了一套政治制度。其內容最可能為下列何者？",
+      "options": [
+        "在領土內設置郡、縣，官員由國君直接任免",
+        "實施科舉制度，促進社會各階層人才的流動",
+        "將百姓編入戶籍，並以法律規範人民的義務",
+        "依據貴族的身分等級，授予土地與冊封爵位"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_11",
+      "subject": "HISTORY",
+      "question": "某君主因西羅馬滅亡後文化知識流失，特聘學者設立新學校、抄寫古羅馬拉丁文著作，使拉丁文成為共通文字。此學者的身分最可能為何？",
+      "options": [
+        "西元前五世紀的希臘哲學家",
+        "西元八世紀的基督教教士",
+        "西元十七世紀的歐洲天文學者",
+        "西元十八世紀的啟蒙運動思想家"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "his_12",
+      "subject": "HISTORY",
+      "question": "彰化平原上曾有稱為「七十二庄」的組織，由漳州人和客家人聯合成立，透過共同宗教活動抵抗鄰近泉州人的勢力。此組織的成立最可能與下列哪一現象有關？",
+      "options": [
+        "鄭氏推行軍屯制度",
+        "清代民間械鬥頻傳",
+        "清朝政府開山撫番",
+        "日本鎮壓漢人抗日"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "his_13",
+      "subject": "HISTORY",
+      "question": "某國在十九世紀末設置一機構，最初用來消毒隔離戰後返國軍人，後來也收容戰俘，在該國參與甲午戰爭、一次大戰、九一八事變與太平洋戰爭時皆發揮作用。此國最可能為何？",
+      "options": [
+        "美國",
+        "德國",
+        "日本",
+        "法國"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "his_14",
+      "subject": "HISTORY",
+      "question": "十七世紀時，「甲」透過提供土地、耕牛、資金借貸，招募「乙」修築城堡、耕種稻米與甘蔗，但甲常以強制力懲罰不願受約束的乙。上述「甲」與「乙」最可能為何？",
+      "options": [
+        "荷蘭聯合東印度公司與漢人",
+        "清帝國與福建、廣東的漢人",
+        "顏思齊集團與沿海的原住民",
+        "鄭氏政權與大肚王國原住民"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_15",
+      "subject": "HISTORY",
+      "question": "十四世紀中國結合自身及波斯原料製作特色商品，銷往印度、埃及與波斯；十六世紀起由西班牙船隻從馬尼拉運往墨西哥城與利馬，歐洲貴族紛紛下單。此物產最可能為何？",
+      "options": [
+        "番薯",
+        "瓷器",
+        "鴉片",
+        "白銀"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "his_16",
+      "subject": "HISTORY",
+      "question": "清末某知識分子主張女子能成為議員、在海陸軍等部門任職，甚至被選為總統，並追求組織新政權為終極目標。此人認為應採取何種作法最可能達成？",
+      "options": [
+        "接受西域的胡人文化",
+        "維護傳統的皇帝制度",
+        "推翻清朝政府建立共和",
+        "效法日本推動君主立憲"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "his_17",
+      "subject": "HISTORY",
+      "question": "曹丕在正式建立曹魏政權前，於延康元年(220 年)實施新人才選用方法，在各郡設置中正官。下列何者最可能是此方法的後續內容？",
+      "options": [
+        "挑選各地賢能者，根據才學德行與資歷表現分為九等",
+        "與耶穌會傳教士進行交流，引進西方科學知識與技術",
+        "長期戰亂導致地方制度轉變，郡縣制度取代封建制度",
+        "主辦地方層級的科舉考試，使平民任官機會逐漸增加"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_18",
+      "subject": "HISTORY",
+      "question": "「自來水管在租界內埋設，法國租界管理處設在萬安里，英國租界管理處設在儲水水塔旁；管線外居民也可請水夫外送。」上述最可能是描寫下列何者的情形？",
+      "options": [
+        "十八世紀初的北京",
+        "十八世紀末的廣州",
+        "十九世紀初的廈門",
+        "十九世紀末的上海"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_19",
+      "subject": "HISTORY",
+      "question": "十一世紀時，旅居中國的穆斯林商人在貿易上須受官方機構管轄，該機構負責收取關稅、接運貢品，並執行香料、珊瑚及象牙等進口商品的專賣。上述機構最可能為何？",
+      "options": [
+        "洋行",
+        "驛站",
+        "市舶司",
+        "總理各國事務衙門"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "his_20",
+      "subject": "HISTORY",
+      "question": "巴黎和會與五四運動後，部分知識分子對西方國家失望，開始轉向世界革命理論，試圖從俄國革命家對受壓迫民族的呼籲中找到改變中國的出路。此內容最可能與下列何者有關？",
+      "options": [
+        "中華民國的建立",
+        "西安事變的發生",
+        "中國共產黨的成立",
+        "文化大革命的發動"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "his_21",
+      "subject": "HISTORY",
+      "question": "某制度的基本涵義是指統治者透過任用非世襲的官員，建立中央集權的政府，初步發展於東周，在秦王朝統一天下後全面施行，隋唐等朝代亦繼續沿用。該制度最可能為何？",
+      "options": [
+        "郡縣制度",
+        "封建制度",
+        "科舉制度",
+        "九品官人法"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_22",
+      "subject": "HISTORY",
+      "question": "理加頭目不滿荷蘭人未能調停部落衝突，在日本人勸說下赴日求援，返鄉後遭荷蘭人監禁，引發日人挾持臺灣長官的衝突，江戶幕府一度關閉荷蘭商館。此事最可能發生於何時何地？",
+      "options": [
+        "十六世紀的澎湖",
+        "十七世紀的大員",
+        "十八世紀的淡水",
+        "十九世紀的卑南"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "his_23",
+      "subject": "HISTORY",
+      "question": "羅馬帝國時期作家普魯塔克提到西元前八世紀某政權曾有「殺嬰」習俗，研究認為此說法可能是基於當時人們熟知該政權過於重視軍事教育所產生的錯誤印象。此政權最可能為何？",
+      "options": [
+        "埃及",
+        "蘇美",
+        "巴比倫",
+        "斯巴達"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_24",
+      "subject": "HISTORY",
+      "question": "「社會上出現『牙刷主義』一說，權貴將資產轉至外國。政府為因應《中美共同防禦條約》不久後失效等危機，端出『莊敬自強，處變不驚』口號，播放〈龍的傳人〉等愛國歌曲。」上述內容最可能與下列何者有關？",
+      "options": [
+        "美國在韓戰後協防臺灣海峽",
+        "美國宣布將與中華民國斷交",
+        "國共內戰使政府敗退至臺灣",
+        "臺灣受到同盟國軍機的空襲"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "his_25",
+      "subject": "HISTORY",
+      "question": "十九世紀晚期美國政府延續亞洲某殖民地的殖民體系，總統發表談話稱：「美國必須以現代教育和基督教文化，教化欠缺能力的殖民地人民，提升其素質。」上述談話最能體現下列何者？",
+      "options": [
+        "因信得救",
+        "天賦人權",
+        "社會達爾文主義",
+        "極權政治的興起"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "his_26",
+      "subject": "HISTORY",
+      "question": "一份契約記載：「竹塹社因稅賦繁重且能捕到的鹿變少，願將貓兒錠草地賣予漢人郭弈榮開墾，每年並由郭弈榮補貼社內稅賦銀二十兩。」對於上述契約的理解，何者最適當？",
+      "options": [
+        "官府的賦稅，影響原住民土地經營方式",
+        "竹塹社原住民，當時被官府歸類為生番",
+        "漢人承買土地，是為了捕獵更多的鹿隻",
+        "竹塹社受到漢人脅迫，舉社向東部遷徙"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_27",
+      "subject": "HISTORY",
+      "question": "法國國王為課徵新稅以解決財政危機，決定恢復自 1614 年以來未再召開的諮詢機關，各界選出 1,139 名代表前往凡爾賽宮進行稅制改革。此「諮詢機關」最可能為何？",
+      "options": [
+        "巴黎和會",
+        "三級會議",
+        "關稅同盟",
+        "聯合國大會"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "his_28",
+      "subject": "HISTORY",
+      "question": "一位檢察官在法庭提到：「本次違法事件是臺灣人意圖謀反，帝國統治過於優厚，竟然還要求設置臺灣議會。反對現行統治方針、不願做日本國民的就離開臺灣。」上述「統治方針」應為何？",
+      "options": [
+        "實施軍事戒嚴",
+        "終止動員戡亂",
+        "貫徹民族自決",
+        "推行內地延長"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "his_29",
+      "subject": "HISTORY",
+      "question": "中國某時期人才選用方式：「脫穎而出者由皇帝親授官職，時人評論：『就算帶領大軍伐遼，從契丹人手中奪回燕雲十六州，其榮耀都比不上呢！』」此方式最可能為何？",
+      "options": [
+        "通過科舉考試入仕",
+        "向天朝納貢受冊封",
+        "奉旨前往德國留學",
+        "依九品官人法獲評上品"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "his_30",
+      "subject": "HISTORY",
+      "question": "「官軍從鹿港登陸後摧破賊巢，只是『逆首』竄入內山。有官員建議除了將諸羅改名嘉義外，臺灣二字也應一併改名。」文中「逆首」最可能是下列何者？",
+      "options": [
+        "朱一貴",
+        "林爽文",
+        "余清芳",
+        "莫那魯道"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "geo_1",
+      "subject": "GEOGRAPHY",
+      "question": "進行屋頂防水工程時，乾燥、高溫的大熱天最有助於品質。下列臺灣北部四個時段的天氣敘述，何者最適合施作？",
+      "options": [
+        "太平洋高壓籠罩，天氣狀況穩定",
+        "大陸冷高壓影響，東北季風增強",
+        "春、夏交替之際，滯留鋒面停留",
+        "強烈冷氣團南下，寒潮(寒流)來襲"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_2",
+      "subject": "GEOGRAPHY",
+      "question": "921大地震由車籠埔逆斷層活動引發。若想以模型來模擬逆斷層的活動狀況，下列何者最合適？",
+      "options": [
+        "將平放的書由兩側擠壓，使書本逐漸彎曲變形",
+        "將平放的塑膠尺由兩側擠壓，直到塑膠尺斷裂",
+        "將一塊黏土往兩側逐漸拉長，直到黏土斷兩塊",
+        "將一塊橡膠往兩側拉長，再放手使之回彈原樣"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "geo_3",
+      "subject": "GEOGRAPHY",
+      "question": "中國1970年代末推動改革開放卻加深區域發展失衡。下列新聞報導，何者最能反映中國區域發展不均的現象？",
+      "options": [
+        "多起沙塵暴直接威脅北京、上海及南京",
+        "推動海上絲路計畫，發展經印度洋航線",
+        "農曆春節湧現數億人次大規模返鄉人潮",
+        "南方乾旱，南水北調威脅南方用水供應"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "geo_4",
+      "subject": "GEOGRAPHY",
+      "question": "英國海洋生物協會將瓶中信投入北海中以研究海流，考量最可能被發現的國家而以三種文字書寫。上述文字最可能包含何者？",
+      "options": [
+        "波蘭文",
+        "荷蘭文",
+        "匈牙利文",
+        "義大利文"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "geo_5",
+      "subject": "GEOGRAPHY",
+      "question": "某作物的世界前四大出口國為泰國、印尼、越南和馬來西亞。根據這些國家的自然環境特徵，該作物最可能為何？",
+      "options": [
+        "小麥",
+        "棉花",
+        "橄欖",
+        "橡膠"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "geo_6",
+      "subject": "GEOGRAPHY",
+      "question": "近年來，在政府與民間的努力下，開發出米麵包、米蛋糕、米布丁、米冰淇淋等新米食。上述作法最可能達成下列何項效益？",
+      "options": [
+        "降低稻米生產成本",
+        "減少水稻耕作人力",
+        "減輕稻米過剩壓力",
+        "確保米食安全管理"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "geo_7",
+      "subject": "GEOGRAPHY",
+      "question": "格陵蘭島位處北極圈附近，全球暖化為當地居民帶來前所未有的焦慮。下列何者最可能為當地居民擔憂的事情？",
+      "options": [
+        "日益變薄的冰層讓雪橇通行變得危險",
+        "冰河侵蝕日漸增強導致耕地面積減少",
+        "海中珊瑚大量死亡造成觀光收益下滑",
+        "氣溫逐年變化使得冬天變長夏天變短"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_8",
+      "subject": "GEOGRAPHY",
+      "question": "棗椰樹主要分布在熱帶乾燥地區，果實椰棗既可作糧食又是製糖原料。全球前兩大分布區為西亞和甲地區，甲地區最可能為何？",
+      "options": [
+        "北非",
+        "南歐",
+        "中美洲",
+        "東南亞"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_9",
+      "subject": "GEOGRAPHY",
+      "question": "某地於2017年入選世界遺產，涵蓋潟湖及珊瑚礁等景觀，中心是玻里尼西亞普遍可見的毛利集會中心。該遺產最可能位於下列何處？",
+      "options": [
+        "(11.88°N，2.49°E)",
+        "(49.93°N，115.43°E)",
+        "(16.84°S，151.37°W)",
+        "(42.85°S，71.87°W)"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "geo_10",
+      "subject": "GEOGRAPHY",
+      "question": "「格外品」是指市場規格之外但品質無虞的農產品，盛產時可能遭大量棄置。下列何項作法較能有效解決上述問題？",
+      "options": [
+        "推動從產地到餐桌的理念，降低食物里程",
+        "善用食品加工，以利農產品的保存與食用",
+        "鼓勵農民改採有機農法，提高農產品售價",
+        "種植基因改造作物，增加單位面積的產量"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "geo_11",
+      "subject": "GEOGRAPHY",
+      "question": "由波蘭、匈牙利、斯洛伐克、捷克組成的維謝格拉德集團，約 20%～30% 商品出口至德國，當德國經濟減緩時產業可能衰退。成員國最可能採取下列何項政策減少衝擊？",
+      "options": [
+        "加速產業創新轉型及尋找新的貿易夥伴",
+        "採取促使各國貨幣升值的政策以利出口",
+        "退出歐盟並從非洲國家引進廉價勞動力",
+        "鼓勵國內勞力密集產業外移至西歐國家"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_12",
+      "subject": "GEOGRAPHY",
+      "question": "臺灣製鞋業在國內及海外約有 3,000 多家工廠，並計畫持續在其他國家籌設新廠。根據製鞋業的產業特色判斷，最可能前往具備下列何種條件的國家設廠？",
+      "options": [
+        "人口眾多且所得較低",
+        "原料豐富且地廣人稀",
+        "動力充足且市場廣大",
+        "資金豐沛且技術密集"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_13",
+      "subject": "GEOGRAPHY",
+      "question": "英格蘭足球超級聯賽在最接近 11 月 11 日的比賽日會舉辦默哀儀式紀念一戰犧牲將士，許多英國殖民地獨立後仍保留此節日。下列何者最可能保有同樣的紀念活動？",
+      "options": [
+        "澳洲職業足球聯賽",
+        "巴西足球甲級聯賽",
+        "荷蘭足球甲級聯賽",
+        "韓國職業足球聯賽"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_14",
+      "subject": "GEOGRAPHY",
+      "question": "1970 年 11 月恆河出海口出現一座最高點僅 2 公尺的沙洲島，引發印度與孟加拉領土爭議，但在解決前便消失。該島嶼形成的原因最可能為何？",
+      "options": [
+        "位處板塊接觸帶，海底火山噴發",
+        "恆河集水區的水土保持持續改善",
+        "恆河河口附近的海平面持續上升",
+        "豪雨侵襲，河流帶來大量堆積物"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "geo_15",
+      "subject": "GEOGRAPHY",
+      "question": "房產專家建議臺北的陽臺盡量不要朝北邊、東北邊，因為冬天容易下雨且易有強風。此建議是否適用於其他地區？",
+      "options": [
+        "適用於臺南，因為冬天時位處季風迎風面的臺南氣候偏溼",
+        "適用於基隆，因為冬天時位處季風背風面的基隆氣候偏溼",
+        "不適用於宜蘭，因為冬天時位處季風迎風面的宜蘭氣候偏乾",
+        "不適用於高雄，因為冬天時位處季風背風面的高雄氣候偏乾"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "geo_16",
+      "subject": "GEOGRAPHY",
+      "question": "臺灣因位於地震帶常發生地震，且易受颱風侵襲，被某金融機構列為較脆弱的十個國家之一。下列哪一國家最可能也因常發生上述二種自然災害而列名其中？",
+      "options": [
+        "日本",
+        "伊朗",
+        "北韓",
+        "澳洲"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_17",
+      "subject": "GEOGRAPHY",
+      "question": "近年甲地房價及物價高漲，且鄰國乙地 1 天的薪水在甲地約 1 小時就賺得到，因此部分甲地人搬至乙地居住，再通勤或遠距至甲地上班。甲地與乙地依序最可能位於何國？",
+      "options": [
+        "法國、英國",
+        "美國、墨西哥",
+        "土耳其、希臘",
+        "馬來西亞、新加坡"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "geo_18",
+      "subject": "GEOGRAPHY",
+      "question": "「碳匯」是指能吸收及儲存含碳化合物的天然或人工倉庫，如森林、濕地、土壤、海洋等。若要增加一國的碳匯，下列何種方法最為適切？",
+      "options": [
+        "以焚林的方式，快速取得種植經濟作物的土地",
+        "於屋頂上方設置太陽能發電板，增加電力供給",
+        "恢復曾經消失的農地，採友善環境的耕作方式",
+        "選用當地食材以減少運輸距離，降低食物里程"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "geo_19",
+      "subject": "GEOGRAPHY",
+      "question": "2024 年 7 月下旬的某次災害造成全臺農損 33 億元，其中雲林縣、臺南市、嘉義縣合計超過一半。依發生時間及受影響地區判斷，此災害最可能為何？",
+      "options": [
+        "颱風帶來的豪大雨淹沒農田",
+        "強勁東北季風吹襲造成水稻倒伏",
+        "梅雨季節的連續降雨造成果樹浸水",
+        "強勁西南風越過山脈形成熱風使作物枯黃"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_20",
+      "subject": "GEOGRAPHY",
+      "question": "日本擴大從越南、菲律賓、印尼、泰國等國招募外籍移工，以補充看護、餐飲及建築業勞動力。下列何者因勞動力短缺及移工來源國高度重疊，受衝擊最大？",
+      "options": [
+        "印度",
+        "美國",
+        "德國",
+        "臺灣"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "geo_21",
+      "subject": "GEOGRAPHY",
+      "question": "某一平埔族族群居住在雪山山脈與中央山脈之間的平原地區，利用竹筏穿梭溪流與海岸間漁獵採集。該族群的生活空間最可能位於現今哪一行政區？",
+      "options": [
+        "宜蘭縣",
+        "苗栗縣",
+        "屏東縣",
+        "臺東縣"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "geo_22",
+      "subject": "GEOGRAPHY",
+      "question": "歐盟預計 2027 年切斷從俄羅斯的化石燃料進口，擺脫對其能源依賴。下列何項措施無助於達成上述目標？",
+      "options": [
+        "制定公共場所更嚴格的暖氣供應標準",
+        "促使石油輸出國家組織維持減產政策",
+        "與其他第三國簽署天然氣的進口協議",
+        "積極發展綠能以增加替代性能源產量"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "geo_23",
+      "subject": "GEOGRAPHY",
+      "question": "黃河是世界含沙量最高的河流，但近年遊客在陝西壺口瀑布拍攝到「清流飛瀑」的罕見景象。此現象最可能與下列何者關係較為密切？",
+      "options": [
+        "瀑布上游流經黃土高原，支流帶入大量泥沙",
+        "瀑布上游實施造林固沙政策，減少泥沙流入",
+        "瀑布下游恰逢雨季，大量降水使得流量增加",
+        "瀑布下游興築壩堤，以壩堤攔阻泥沙變良田"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "geo_24",
+      "subject": "GEOGRAPHY",
+      "question": "2018 年於阿拉斯加南方海域（西經 149.20 度、北緯 56.00 度）發生規模 8.0 地震。根據震央位置判斷，發布評估的應是下列哪一海嘯警報中心？",
+      "options": [
+        "太平洋海嘯警報中心",
+        "印度洋海嘯警報中心",
+        "加勒比海海嘯警報中心",
+        "東北大西洋暨地中海及相連海域海嘯警報中心"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "civ_1",
+      "subject": "CIVICS",
+      "question": "因網路與即時通訊發達，花蓮郵局決定裁撤路邊無人使用的郵筒，僅保留郵局前郵筒。這反映了下列何種現象？",
+      "options": [
+        "信件量顯示出人際疏離感增加",
+        "科技發展導致社會變遷的現象",
+        "郵局收送信件的勞動需求漸增",
+        "民眾的秘密通訊自由受到限制"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_2",
+      "subject": "CIVICS",
+      "question": "過去總認為「法不入家門」，近年政府制定《家庭暴力防治法》以處理家暴問題。下列何者屬於該法規的作法？",
+      "options": [
+        "以感化教育處理少年暴力問題",
+        "禁止兒童及少年出入不良場所",
+        "法院核發保護令保障受害者安全",
+        "由法院宣告剝奪不適任父母親權"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_3",
+      "subject": "CIVICS",
+      "question": "大偉參加兩人三腳只想贏得獎金，阿熊則是為了友誼與榮耀而參加。關於兩人的參賽行為，下列何項解釋最適當？",
+      "options": [
+        "大偉參加比賽的誘因比阿熊要高",
+        "獎金有助於提高兩人參賽的誘因",
+        "影響兩人是否參加比賽的誘因不同",
+        "兩人對參加比賽所預期的報酬相同"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_4",
+      "subject": "CIVICS",
+      "question": "「甲店牛仔褲售 3 隻雞，乙店售 10 條魚，難以確認哪家較貴；若有共同貨幣即可解決。」這最能凸顯貨幣的何種功能？",
+      "options": [
+        "交易媒介",
+        "清償債務",
+        "價值儲存",
+        "價值衡量"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_5",
+      "subject": "CIVICS",
+      "question": "政府以公益彩券回饋金協助弱勢繳納健保費，並放寬低收入戶門檻提供社會救助。這二項作法主要是為了達成下列何項目的？",
+      "options": [
+        "確保民眾財產權利",
+        "縮短城鄉發展差距",
+        "保障人民生存權利",
+        "推廣志工服務活動"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_6",
+      "subject": "CIVICS",
+      "question": "近年「開放政府資料」受重視，民眾可取得政府資訊以監督施政。此作法有助於落實下列何種目標？",
+      "options": [
+        "提升人民的資訊倫理素養",
+        "強化分權制衡的監督機制",
+        "提供政治參與的多元管道",
+        "增進媒體教育文化的功能"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_7",
+      "subject": "CIVICS",
+      "question": "小治想買偶像劇男主角用的手機，老師提醒：「很多產品由廠商贊助，閱聽人應注意戲劇的引導效果。」老師所強調的概念為何？",
+      "options": [
+        "認識自我實現的意義",
+        "分辨不實廣告的資訊",
+        "解讀媒體隱含的價值",
+        "瞭解大眾文化的發展"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_8",
+      "subject": "CIVICS",
+      "question": "某咖啡連鎖品牌在巴黎與上海呈現近似店面畫面，甚至讓飲茶為主的亞洲消費者變成咖啡迷。上述現象與下列何者最相符？",
+      "options": [
+        "行銷重點主打物美價廉",
+        "全球消費行為漸趨一致",
+        "商品生產過程更加多元",
+        "飲食習慣符合地方特色"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_9",
+      "subject": "CIVICS",
+      "question": "民間團體呼籲政府將逾期停留或居留的外國人納入公費疫苗施打對象，以免染疫危及生命安全。此呼籲隱含下列哪一觀點？",
+      "options": [
+        "公民參政權應受到重視",
+        "政府應得到人民定期授權",
+        "基本人權應受到普遍性保障",
+        "國家權力應受制衡以免遭濫用"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_10",
+      "subject": "CIVICS",
+      "question": "印尼計畫將首都遷至婆羅洲以解決雅加達環境負荷過重問題，但專家警告恐破壞紅毛猩猩棲息地。上述討論與下列何項議題最相符？",
+      "options": [
+        "歷史古都的文化保存",
+        "遷移首都的機會成本",
+        "都市人口結構的變化",
+        "群島國家國土的擴張"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_11",
+      "subject": "CIVICS",
+      "question": "我國受限於一個中國原則無法加入國際刑警組織，難以確認入境旅客犯罪紀錄與追緝潛逃罪犯。這顯示對我國產生哪一影響？",
+      "options": [
+        "兩岸互信不足造成軍事衝突現象頻傳",
+        "兩岸交流趨緩使得經濟貿易往來受阻",
+        "資訊科技落差造成區域發展程度不均",
+        "資訊傳達受限使得國內治安風險升高"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_12",
+      "subject": "CIVICS",
+      "question": "甲在質詢行政院衛生福利部部長時，要求對故意販售變質飲料的廠商予以重罰。關於甲所擔任的公職，下列敘述何者正確？",
+      "options": [
+        "負責審查法律是否違憲",
+        "負責審查中央政府預算",
+        "經由地方層級的選舉所產生",
+        "由行政院院長提請總統任命"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_13",
+      "subject": "CIVICS",
+      "question": "「飢餓行銷」透過媒體宣傳排隊熱潮、營造即將搶購一空的話題來引起消費欲望。關於此手法對消費市場的影響，下列敘述何者最適當？",
+      "options": [
+        "廠商間的競爭使消費者的選擇增加",
+        "業者的行銷手法將提高市場競爭程度",
+        "消費者受價格誘因影響而增加消費欲望",
+        "民眾的購物意願受非金錢誘因影響而提高"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_14",
+      "subject": "CIVICS",
+      "question": "有人為影響選舉結果把戶籍遷至非實際居住區，觸犯《刑法》遭檢察官主動起訴。關於違法者在偵查審判中，下列何種情況最可能出現？",
+      "options": [
+        "遭到落選者提起民事訴訟要求損害賠償",
+        "在遭檢察官偵查的過程中度過18歲生日",
+        "被查出是在投票日的六個月前遷移戶籍",
+        "因為觸犯告訴乃論之罪而受到刑事處罰"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_15",
+      "subject": "CIVICS",
+      "question": "面對少子女化與人口負成長，有學者建議透過「社會增加」的方向來思考提高國民人數的對策。下列何項對策最相符？",
+      "options": [
+        "提高外籍移工僱用人數",
+        "鼓勵各國人才歸化入籍",
+        "推動老人長期照護政策",
+        "增加公立幼兒托育中心"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_16",
+      "subject": "CIVICS",
+      "question": "政府對供應不實有機農產品的業者處以罰鍰。此處罰與下列何者受到的處罰類型相同？",
+      "options": [
+        "小華拒絕歸還向同事借的相機",
+        "大明竊取隔壁鄰居家中的財物",
+        "官員制定政策引發許多民眾不滿",
+        "父母縱容少年抽菸而遭行政處分"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_17",
+      "subject": "CIVICS",
+      "question": "大法官解釋第 748 號宣告《民法》未保障同性婚姻違反《憲法》平等權與婚姻自由之意旨，限期完成修法。這顯示出我國《憲法》的哪一項特性？",
+      "options": [
+        "規範範圍最廣",
+        "法律位階最高",
+        "修改程序困難",
+        "條文內容簡要"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_18",
+      "subject": "CIVICS",
+      "question": "小央花費數萬元購買限量模型，父母反對並陪同要求退貨。依我國法律規定，就小央的年齡而言此契約須經法定代理人同意才生效。訂立該規定的用意最可能為何？",
+      "options": [
+        "維護無行為能力人的權益",
+        "矯正未成年人的犯罪行為",
+        "保護限制行為能力人的權益",
+        "預防未成年人從事犯罪行為"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_19",
+      "subject": "CIVICS",
+      "question": "我國曾因害蟲疑慮禁止新鮮山竹進口，市面只買得到冷凍山竹；2019 年開放經殺蟲處理的新鮮山竹進口，雖價格較高仍迅速售罄。此開放政策帶來下列何項影響？",
+      "options": [
+        "貿易出超金額因而擴大",
+        "農業出口總額因而上升",
+        "購物意願因價格變化而提高",
+        "產品選擇因而變得更加多元"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_20",
+      "subject": "CIVICS",
+      "question": "2018 年臺灣約有 150 萬壯年人口因須承擔無酬勞動而未就業，學者建議設法提高這些人參與市場勞動的意願。下列何者最可能是該學者的建議之一？",
+      "options": [
+        "延後高齡勞工的退休年齡",
+        "廣設優質平價的托育機構",
+        "增加中小企業的就業機會",
+        "健全國際志工的培訓制度"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_21",
+      "subject": "CIVICS",
+      "question": "藍蟹原產於美洲，隨船舶壓艙水被帶往地中海。法國沿岸食用者少使漁民生計受衝擊；北非突尼西亞漁民則捕捉販售獲得不錯收入。上述內容探討的主題最可能為何？",
+      "options": [
+        "漁民如何在市場競爭中受惠",
+        "漁民如何應對外來文化的衝擊",
+        "全球化現象如何影響漁民的生活",
+        "資訊科技發展如何便利漁民的生活"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_22",
+      "subject": "CIVICS",
+      "question": "臺灣於 2019 年底迎來首批合法農業移工，由「外展機構」聘僱外國人並指派至服務場所從事農務工作。此政策推行主要是為了因應下列何項問題？",
+      "options": [
+        "農業勞動力老化",
+        "農產品的安全性",
+        "農村失業率偏高",
+        "稻米的生產過剩"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "civ_23",
+      "subject": "CIVICS",
+      "question": "某部電影描述主角與母親及祖母同住在美國舊金山華人聚集街區，拿筷子吃飯、共度春節及清明節，且生活中經常使用華語。此情節的文化意涵及傳播方式，與下列何者最相近？",
+      "options": [
+        "利用國際婦女節倡導家務分工性別平權理念",
+        "來自泰、緬的新住民與移工齊聚慶祝潑水節",
+        "推行國語運動貶低母語所產生的不平等現象",
+        "華人認為烏鴉象徵厄運，在日本則象徵吉祥"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_24",
+      "subject": "CIVICS",
+      "question": "臺灣不同地區民眾對各種社會議題的關注傾向有所差異。下列何者最可能為離島地區民眾較為關注的議題？",
+      "options": [
+        "適當管制房價，降低民眾租屋或購屋的負擔",
+        "落實區域間資源分配，讓民眾獲得同等醫療品質",
+        "管制重工業廢水的排放，避免造成土壤重金屬汙染",
+        "大規模土石流或崩塌，可能導致建築物毀損及人員傷亡"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_25",
+      "subject": "CIVICS",
+      "question": "一間跨國咖啡公司在某國傳統文化觀光區設店引發居民抗議，於是改用相容於環境的色系、將英文招牌改用當地文字並增售當地特色餐點。此舉動與下列何者最相符？",
+      "options": [
+        "成立跨國企業，強化國際分工",
+        "憑藉強勢文化，推動產業轉型",
+        "尊重多元文化，促進文化融合",
+        "凝聚社區認同，發展社區組織"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_26",
+      "subject": "CIVICS",
+      "question": "美國於 2022 年起禁止進口來自中國新疆的商品，除非企業提出證據證明生產過程沒有涉及強迫勞動問題。美國執行此管制措施的主要理由最可能為何？",
+      "options": [
+        "擴大對外貿易的出超金額",
+        "減少全球化下的貿易障礙",
+        "保障旅外國民的工作權益",
+        "避免侵害人權的商業行為"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_27",
+      "subject": "CIVICS",
+      "question": "某大學在校內美食街設立意見回饋箱。下列何項回饋意見最能提升市場的競爭程度？",
+      "options": [
+        "廠商應提供校內師生購買餐點九折優惠",
+        "應要求廠商提供餐點食材的生產履歷證明",
+        "希望廠商販售份量較少且價格較便宜的餐點",
+        "學校應招募更多廠商進駐美食街提供多元餐點"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_28",
+      "subject": "CIVICS",
+      "question": "依《勞動事件法》規定，出勤紀錄內記載的勞工出勤時間，都預設為經雇主同意的加班工作，若雇主認為並非加班則須自行舉證。此立法考量的理由最可能為何？",
+      "options": [
+        "消除職場上出現的性別歧視行為",
+        "確保勞工可維持基本的生活水準",
+        "禁止超時工作以保障童工的身心健康",
+        "平衡勞資雙方之間權力不對等的關係"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_29",
+      "subject": "CIVICS",
+      "question": "甲資料：統治者下令修鑿運河，強行徵召數百萬人民勞役。乙資料：地方政府研擬興建社會住宅，議會要求依法召開公聽會聽取居民意見。關於兩者作法的敘述何者最適當？",
+      "options": [
+        "甲資料顯示當時的市場勞動權利受法律保障",
+        "乙資料顯示當時的政府權力受到約束與制衡",
+        "二則資料皆顯示公共建設以促進公平正義為主要考量",
+        "二則資料皆顯示公共意見是經由大眾反覆討論而形成"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_30",
+      "subject": "CIVICS",
+      "question": "「社會企業」透過商業活動營利，以改善社會或環境問題為目標，並將利潤繼續投入改善社會或環境問題。下列何種作法與上述經營模式最相符？",
+      "options": [
+        "運用低價策略創造企業優勢",
+        "制定法律推行友善勞工政策",
+        "提倡公平貿易幫助小農發展",
+        "募集善心捐款扶助弱勢群體"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_31",
+      "subject": "CIVICS",
+      "question": "小明的爺爺是中度失智症患者，家人擔心他將土地房屋贈送給陌生人，律師建議向法院聲請對爺爺作出「監護宣告」。此建議希望達成下列何項法律效果？",
+      "options": [
+        "讓爺爺成為無行為能力人，以保障其財產",
+        "讓爺爺成為限制行為能力人，以保障其財產",
+        "讓爺爺成為無行為能力人，以保障其契約自由",
+        "讓爺爺成為限制行為能力人，以保障其契約自由"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "civ_32",
+      "subject": "CIVICS",
+      "question": "2022 年底，在日本工作的菲律賓籍移工發現，每月拿出相同金額的日幣兌換成菲律賓披索匯回家鄉，換到的披索卻比年初減少約 10%，因而打算改往澳洲工作。其原因之一最可能為何？",
+      "options": [
+        "菲律賓披索相對日幣升值",
+        "菲律賓披索相對新臺幣貶值",
+        "去臺灣工作的機會成本比去日本低",
+        "去澳洲工作的機會成本比去日本高"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "civ_33",
+      "subject": "CIVICS",
+      "question": "小萱發現日本動畫中主角考卷每題都畫上「✓」卻拿零分，與自己全畫「✓」拿滿分不同，後來得知日本畫「○」才代表答對。這最適合說明下列哪一現象？",
+      "options": [
+        "各國移民的習俗多元並存",
+        "社會制度隨著時間而變動",
+        "不同文化間存在些許差異",
+        "文化交流後產生位階高低"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_34",
+      "subject": "CIVICS",
+      "question": "2023 年法國爆發臭蟲危機，因觀光客、商務旅客及國際移工的遷移，使得臭蟲藏在行李中蔓延至許多國家。上述內容最主要在探討下列何項議題？",
+      "options": [
+        "國際移工引入帶來的文化衝突",
+        "區域糾紛擴大引發的民生困境",
+        "高度工業化與氣候變遷的關係",
+        "經濟全球化對人類生活的影響"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "id": "civ_35",
+      "subject": "CIVICS",
+      "question": "小蔓的父母離婚後，母親與阿德再婚。若阿德婚後未進行任何法律程序改變成員關係，僅依上述內容判斷，小蔓與阿德間的親屬關係應為何？",
+      "options": [
+        "姻親",
+        "配偶",
+        "旁系血親",
+        "直系血親"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "civ_36",
+      "subject": "CIVICS",
+      "question": "甲國放寬外國人申請永久居留條件。從我國法律規定的角度分析，取得永久居留資格者與該國國民在權利義務上，下列何項敘述最適當？",
+      "options": [
+        "皆具有參與公民投票的資格",
+        "皆具有發表時事評論的自由",
+        "皆具有擔任民意代表的機會",
+        "皆具有接受國民教育的義務"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "civ_37",
+      "subject": "CIVICS",
+      "question": "我國 2023 年與宏都拉斯斷交後恢復課徵產品關稅，白蝦進口量大減；2025 年將開放貝里斯白蝦零關稅進口以增加供應來源。下列哪一推論最合理？",
+      "options": [
+        "受到對貝里斯政策的影響，我國市場上白蝦的售價下降",
+        "受到對貝里斯政策的影響，貝里斯的貿易出超金額下降",
+        "受到對宏都拉斯政策的影響，宏都拉斯的貿易出超金額上升",
+        "受到對宏都拉斯政策的影響，我國白蝦市場的競爭程度上升"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "civ_38",
+      "subject": "CIVICS",
+      "question": "老師講解「權力分立」與分權制衡的概念，以避免政府濫權或侵害人民權利。下列何者的互動關係符合上述概念？",
+      "options": [
+        "總統任命執政黨的黨員擔任行政院院長",
+        "縣長推動觀光活動以籌措地方政府財源",
+        "行政院對於窒礙難行的法案提出覆議",
+        "民眾為表達對政策不滿上街遊行抗議"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_39",
+      "subject": "CIVICS",
+      "question": "臺北市制定《臺北市競選廣告物管理自治條例》，限制競選廣告設置，違規者將處以罰鍰並限期移除。關於此法規的敘述，下列何者最適當？",
+      "options": [
+        "臺北市採行正向誘因，處理競選廣告違規問題",
+        "該條例若需修正，應由立法院依照規定三讀通過",
+        "違規受罰者若不服處分，可提起訴願進行權利救濟",
+        "政府透過刑事處罰手段，預防選舉期間發生犯罪行為"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "civ_40",
+      "subject": "CIVICS",
+      "question": "環保團體推出「掃了再買」APP，掃描條碼即可看到製造商有無違反環保法規遭罰紀錄，提供消費者更多資訊以改變選擇。下列敘述何者最適當？",
+      "options": [
+        "有助於增加消費者的購物支出",
+        "呈現出法律變革影響科技發展",
+        "揭露各企業曾經發生的民事紛爭",
+        "藉由影響個人偏好改變消費行為"
+      ],
+      "answerIndex": 3
+    }
+  ]
+}
